@@ -5,7 +5,7 @@ Suppose you are a rookie developer in the payments team of an online business or
 This is an attempt to simplify the core concepts you need to know and bring you up to speed with payments.
 
 <p align="left">
-  <img src="https://superblog.supercdn.cloud/site_cuid_clcfts4oe1465391lmlsk2lzibf/images/payment-02-1672996810327-compressed.png" width="300px" />
+  <img src="https://superblog.supercdn.cloud/site_cuid_clcfts4oe1465391lmlsk2lzibf/images/payment-02-1672996810327-compressed.png" width="400px" />
 </p>
 
 # Terminologies​
