@@ -35,9 +35,9 @@ Payment processors also provide a simple API library that merchants can use to b
 
 All transactions are aggregated under the Payment Processors' master MID, and the merchants will not have to enter into any contractual relationship with a bank. 
 
-Stripe, Adyen, and Paypal are examples of Payment Processors.
+> Stripe, Adyen, and Paypal are examples of Payment Processors.
 
-The flipside of payment processors is that merchants are dependent on them for all things payments - costs, types of payment methods accepted, successful authorization, even the payments page UI.
+The flipside of payment processors is that merchants are dependent on them for all things payments - costs, types of payment methods accepted, successful authorization, even the payments page user interface.
 
 (To know more about payment processors in the US, read our [blog here](https://blog.hyperswitch.io/top-international-payment-gateways-processors-for-us-merchants-clciukvel283611kmw10cos5ps/)).
 
