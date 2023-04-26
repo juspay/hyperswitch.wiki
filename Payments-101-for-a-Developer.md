@@ -1,4 +1,4 @@
-Are you are a rookie developer in the payments team of an online business or a payments service provider (PSP)?
+Suppose you are a rookie developer in the payments team of an online business or a payments service provider (PSP)...
 
 >It could be frustrating to encounter your team members using various payment terminologies in every conversation. 
 
