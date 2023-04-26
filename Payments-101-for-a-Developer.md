@@ -19,7 +19,7 @@ The Issuer must ensure that the customer undergoes the KYC and risk underwriting
 Say, if a customer uses a Wells Fargo bank credit card on the American Airlines website, Wells Fargo is termed the Issuer. In other words, the Issuer of the credit card payment method to a customer.
 
 ## Acquirer
-In order to receive online payments from customers, any Merchant would have to open an account (termed a Merchant Account or MID) with a Bank. This bank is known as the `Acquirer` or Acquiring bank. Typically online payments can create intrinsic risk for the Acquirer wherein the merchant may accept payments and fail to provide the product or service. Hence it is the Acquirer's responsibility to ensure sufficient KYB (Know Your Business) and risk underwriting for the merchant.
+In order to receive online payments from customers, any Merchant would have to open an account (termed a Merchant Account or MID) with a Bank. This bank is known as the `Acquirer` or `Acquiring bank`. Typically online payments creates intrinsic risk for the Acquirer wherein the merchant may accept payments and fail to provide the product or service. Hence it is the Acquirer's responsibility to ensure sufficient `KYB (Know Your Business)` and risk underwriting for the merchant.
  
 ## Network or Scheme
 `Network` or `Scheme` is the protocol that helps to connect Issuing and Acquiring banks. In the case of card transactions, this will be MasterCard, Visa, American Express, and Diners which are termed international acquirers.
@@ -33,9 +33,7 @@ Since banks could be slow in onboarding merchants and may not be able to service
 
 Payment processors also provide a simple API library that merchants can use to build their tech to accept online payments.
 
-All transactions are aggregated under the Payment Processors' master MID, and the merchants will not have to enter into any contractual relationship with a bank. 
-
-> Stripe, Adyen, and Paypal are examples of Payment Processors.
+All transactions are aggregated under the Payment Processors' master MID, and the merchants will not have to enter into any contractual relationship with a bank. `Stripe`, `Adyen` and `Paypal` are examples of Payment Processors.
 
 The flipside of payment processors is that merchants are dependent on them for all things payments - costs, types of payment methods accepted, successful authorization, even the payments page user interface.
 
@@ -44,7 +42,11 @@ The flipside of payment processors is that merchants are dependent on them for a
 ## PCI Compliance
 `Payment card industry` (PCI) compliance is mandated by card companies to help ensure the security of card transactions in the payments industry. Any merchant that wants to process, store or transmit credit card data must be PCI compliant, according to the PCI Compliance Security Standard Council.
 
-Generally, merchants/businesses prefer to avoid undergoing the complex process of Annual PCI Compliance Audits for two reasons: (i) it is not their core business, and (ii) the audits are time-consuming recurring activities. So a Non-PCI compliant merchant's website cannot directly accept the card data from the user (on the frontend user interface) nor store the card data on the servers (the backend). Hence such merchants will need third-party solutions to handle and store card data in a PCI-compliant manner.
+Generally, merchants/businesses prefer to avoid undergoing the complex process of Annual PCI Compliance Audits for two reasons: 
+- It is not their core business, and
+- PCI audits is a time-consuming and recurring activity. 
+
+So a Non-PCI compliant merchant's website cannot directly accept the card data from the user (on the frontend user interface) nor store the card data on the servers (the backend). Hence such merchants will need third-party solutions to handle and store card data in a PCI-compliant manner.
 
 ## GDPR Compliance
 The `General Data Protection Regulation (GDPR)` is a privacy and security law drafted and passed by the European Union (EU) for the following objectives:
