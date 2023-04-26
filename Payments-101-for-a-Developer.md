@@ -6,28 +6,28 @@ This is an attempt to simplify the core concepts you need to know and bring you 
 
 # Terminologies​
 ## Customer or End User
-The Customer or End User is the one who wishes to make an online payment in return for a product or service.
+The `Customer` or `End User` is the one who wishes to make an online payment in return for a product or service.
 
 ## Merchant
-The provider of the product or service is termed a Merchant. This could be any online service provider such as an airline service provider, hyperlocal delivery, consumer service, OTT content provider, or hotel booking site.
+The provider of the product or service is termed a `Merchant`. This could be any online service provider such as an airline service provider, hyperlocal delivery, consumer service, OTT content provider, or hotel booking site.
 
 ## Issuer
-The bank/ provider which issued the payment method to the customer is termed as Issuer or Issuing Bank. The Payment Method could be a Credit card, Debit card, Buy Now Pay Later account, or Wallet Account.
+The bank/ provider which issued the payment method to the customer is termed as `Issuer` or Issuing Bank. The Payment Method could be a `Credit card`, `Debit card`, `Buy Now Pay Later account`, or `Wallet Account`.
 
 The Issuer must ensure that the customer undergoes the KYC and risk underwriting process before being provided with a payment method.
 
 Say, if a customer uses a Wells Fargo bank credit card on the American Airlines website, Wells Fargo is termed the Issuer. In other words, the Issuer of the credit card payment method to a customer.
 
 ## Acquirer
-In order to receive online payments from customers, any Merchant would have to open an account (termed a Merchant Account or MID) with a Bank. This bank is known as the Acquirer or Acquiring bank. Typically online payments can create intrinsic risk for the Acquirer wherein the merchant may accept payments and fail to provide the product or service. Hence it is the Acquirer's responsibility to ensure sufficient KYB (Know Your Business) and risk underwriting for the merchant.
+In order to receive online payments from customers, any Merchant would have to open an account (termed a Merchant Account or MID) with a Bank. This bank is known as the `Acquirer` or Acquiring bank. Typically online payments can create intrinsic risk for the Acquirer wherein the merchant may accept payments and fail to provide the product or service. Hence it is the Acquirer's responsibility to ensure sufficient KYB (Know Your Business) and risk underwriting for the merchant.
  
 ## Network or Scheme
-Network or Scheme is the protocol that helps to connect Issuing and Acquiring banks. In the case of card transactions, this will be MasterCard, Visa, American Express, and Diners which are termed international acquirers.
+`Network` or `Scheme` is the protocol that helps to connect Issuing and Acquiring banks. In the case of card transactions, this will be MasterCard, Visa, American Express, and Diners which are termed international acquirers.
 
-Each country might also have its own local card networks, such as UnionPay for China, Rupay for India, and Cartes Bancaires for France.
+Each country might also have its own local card networks, such as `UnionPay` for China, `Rupay` for India, and `Cartes Bancaires` for France.
 
 ## Payment Processor
-Before payment processors, merchants needed to open an MID and onboard as a merchant directly with a bank. They then had to build, from scratch, the tech to accept online payments and pass transactions to their Bank (the aquirer). All this was a difficult, complex, time-consuming journey.  
+Before payment processors, merchants needed to open an MID and onboard as a merchant directly with a bank. They then had to build, from scratch, the tech to accept online payments and pass transactions to their Bank (the acquirer). All this was a difficult, complex, time-consuming journey.  
 
 Since banks could be slow in onboarding merchants and may not be able to service a large population of growing merchants, entities termed as payment processors, entered the picture. Payment processors register a master MID with an acquiring bank and use the master MID to onboard merchants with a faster underwriting process and provide better service.
 
@@ -42,12 +42,12 @@ The flipside of payment processors is that merchants are dependent on them for a
 (To know more about payment processors in the US, read our [blog here](https://blog.hyperswitch.io/top-international-payment-gateways-processors-for-us-merchants-clciukvel283611kmw10cos5ps/)).
 
 ## PCI Compliance
-Payment card industry (PCI) compliance is mandated by card companies to help ensure the security of card transactions in the payments industry. Any merchant that wants to process, store or transmit credit card data must be PCI compliant, according to the PCI Compliance Security Standard Council.
+`Payment card industry` (PCI) compliance is mandated by card companies to help ensure the security of card transactions in the payments industry. Any merchant that wants to process, store or transmit credit card data must be PCI compliant, according to the PCI Compliance Security Standard Council.
 
 Generally, merchants/businesses prefer to avoid undergoing the complex process of Annual PCI Compliance Audits for two reasons: (i) it is not their core business, and (ii) the audits are time-consuming recurring activities. So a Non-PCI compliant merchant's website cannot directly accept the card data from the user (on the frontend user interface) nor store the card data on the servers (the backend). Hence such merchants will need third-party solutions to handle and store card data in a PCI-compliant manner.
-GDPR Compliance
 
-The General Data Protection Regulation (GDPR) is a privacy and security law drafted and passed by the European Union (EU) for the following objectives:
+## GDPR Compliance
+The `General Data Protection Regulation (GDPR)` is a privacy and security law drafted and passed by the European Union (EU) for the following objectives:
 
 * It is designed to give individuals (EU citizens) more control over data collected, used, and protected online.
 
