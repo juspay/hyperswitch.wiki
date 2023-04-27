@@ -105,4 +105,4 @@ All payments received from the customers are consolidated and transferred to the
 
 ---
 Want to contribute? Check out some of our [good first issues here](https://github.com/juspay/hyperswitch/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
-Try Hyperswitch. [Get your API keys here](https://app.hyperswitch.io/)
+\n Try Hyperswitch. [Get your API keys here](https://app.hyperswitch.io/)
