@@ -12,7 +12,7 @@ We reached the offending function and as it turned out, the bug was literally on
 
 Consider the example below:
 
-```
+```rust
 struct PsqlWrapper;
 
 struct KafkaWrapper {
@@ -53,7 +53,7 @@ We have 2 structs here. The `PsqlWrapper` is a struct that allows us to connect 
 
 But instead of calling the function from the `PsqlWrapper`, we ended up calling the one from the `KafkaWrapper`. So, the fix here was simple.
 
-```
+```rust
 - // Instead of
 - self.do_something_second().await
 + // It should be
@@ -70,7 +70,7 @@ Mostly us, but we wanted to understand how this evaded the ever watchful rust co
 
 `async_trait` is the second culprit under investigation. Currently, Rust on its own doesn’t support async traits, so someone came up with a clever way to achieve it. (GG `dtolnay/async_trait`). They used the `dyn Future`. Fun fact, Rust itself recommends using the `dyn Future` if we want to achieve recursion. However Rust doesn’t warn us about unconditional_recursion when we use it. 
 
-```
+```rust
 async fn do_something() {
     do_something().await;
 }
@@ -92,7 +92,7 @@ If you’re curious, here’s the general idea behind how async_trait (the crate
 (`Pin<Box<...>>` just pins the internal value to a specific location in memory, and prevents it from moving)
 
 A function that returns an `impl Future`:
-```
+```rust
 fn do_something() -> impl Future<Output = ()> {
     async { do_something().await }
 }
@@ -111,7 +111,7 @@ error[E0720]: cannot resolve opaque type
 */
 ```
 A function that returns a `dyn Future`:
-```
+```rust
 fn do_something() -> Pin<Box<dyn Future<Output = ()>>> {
     Box::pin(async { do_something().await })
 }
