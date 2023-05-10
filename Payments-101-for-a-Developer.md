@@ -1,6 +1,8 @@
+>By Manoj Radhakrishnan
+
 Suppose you are a rookie developer in the payments team of an online business or a payments service provider (PSP)...
 
->It could be frustrating to encounter your team members using various payment terminologies in every conversation. 
+It could be frustrating to encounter your team members using various payment terminologies in every conversation. 
 
 This is an attempt to simplify the core concepts you need to know and bring you up to speed with payments.
 
