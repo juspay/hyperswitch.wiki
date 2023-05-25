@@ -8,7 +8,7 @@ merchants.
 
 ## Fun Facts about me
 
-<a href="https://freeimage.host/i/HrHkrgf"><img src="https://iili.io/HrHkrgf.md.png" alt="HrHkrgf.md.png" border="0"></a><br /><a target='_blank' width=1000 />
+<a href="https://freeimage.host/i/HrHkrgf"><img src="https://iili.io/HrHkrgf.md.png" alt="HrHkrgf.md.png" border="0"></a><br /><a target='_blank' />
 
 ## Who am I?
 
