@@ -1,5 +1,3 @@
-![](https://ibb.co/jJ15mg3)
-
 No-code payments automation is a novel concept to eliminate code from accepting payments and managing payments lifecycle. This is to help you decide whether it is relevant to your business and how you should invest in payments automation.
 
 > (A) Are you processing payments beyond USD 10 million per annum?
