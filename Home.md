@@ -1,3 +1,7 @@
+## Hi there, my name is !
+![](https://hyperswitch.io/logos/hyperswitch.svg)
+
+
 ## Why was I born?
 
 Fintech services, especially payments, should be Open, Fast, Reliable & Affordable - to serve billions of people at scale. So, I was conceived
@@ -36,8 +40,7 @@ My design principles are:
 * Abstracted Storage / DB layer with the flexibility to support distributed systems with high security, scale, performance, and low-cost
 * API wire compatibility with leading payments providers to enable easy migration
 
-What are my values?
-
+## What are my values?
 * Reliable
 * Open & Inclusive
 * Fast
@@ -51,7 +54,7 @@ What are my values?
 I am an open system with solid community support across the globe. My parent company, [Juspay Technologies](https://juspay.in/), was born in 2012 with a mission to simplify payments. By the end of 2022, Juspay's tech platform processed 35 million transactions daily, and its payments SDK is used in more than 1.5 Bn App installs. In addition, Juspay has contributed to multiple innovations in India's payment ecosystem, viz. BHIM App, UPI 2FA SDK, BECKN Foundation, OCEN Protocol, etc. Juspay has 1000+ employees across 6 offices.
 
 ## Get in Touch
-Email:[hyperSwitch@juspay.in](mailto:hyperswitch@juspay.in)​
+Email: [hyperSwitch@juspay.in](mailto:hyperswitch@juspay.in)​
 
 ​[Discord](https://discord.gg/XbHNKqeAjE) | ​[Slack](https://join.slack.com/t/hyperswitch-io/shared_invite/zt-1k6cz4lee-SAJzhz6bjmpp4jZCDOtOIg) | [LinkedIn](https://www.linkedin.com/company/hyperswitch?originalSubdomain=in) | [Twitter](https://twitter.com/HyperSwitchIO)
 
