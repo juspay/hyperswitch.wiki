@@ -7,7 +7,7 @@ It could be frustrating to encounter your team members using various payment ter
 This is an attempt to simplify the core concepts you need to know and bring you up to speed with payments.
 
 <p align="left">
-  <img src="https://superblog.supercdn.cloud/site_cuid_clcfts4oe1465391lmlsk2lzibf/images/payment-02-1672996810327-compressed.png" width="400px" />
+  <img src="https://superblog.supercdn.cloud/site_cuid_clcr96b0c554951pnt4gir7s48/images/payment-02-1672996810327-compressed.png" width="400px" />
 </p>
 
 # Terminologies​
