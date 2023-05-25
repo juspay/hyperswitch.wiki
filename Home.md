@@ -8,7 +8,7 @@ merchants.
 
 ## Fun Facts about me
 
-![](https://freeimage.host/i/HrHkrgf)
+![Fun facts about me](https://freeimage.host/i/HrHkrgf)
 
 ## Who am I?
 
