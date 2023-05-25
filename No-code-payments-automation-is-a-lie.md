@@ -2,11 +2,11 @@
 
 No-code payments automation is a novel concept to eliminate code from accepting payments and managing payments lifecycle. This is an attempt to help you decide whether it is relevant to your business and how you should invest in payments automation.
 
-> (A) Are you processing payments beyond USD 10 million per annum?
+> (A) Are you business processing beyond USD 10 million per annum?
 
 > (B) Are you evaluating integration with more than one payment processor?
 
-If you’ve answered ‘yes’ to both questions above and are considering investing in no-code payments automation, beware!! If someone is trying to sell you a no-code payments automation stack to get rid of developers, the tech team, and the payments operations team - it is a big lie !!
+If you’ve answered ‘yes’ and you are considering investing in no-code payments automation, beware!! If someone is trying to sell you a no-code payments automation stack to get rid of developers, the tech team, and the payments operations team - it is a big lie !!
 
 Email us if you have still managed 100% no-code automation upon a multi-processor payments stack. We want to buy you a beer and learn how you did it !!
 
