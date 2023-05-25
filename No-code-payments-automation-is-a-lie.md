@@ -28,7 +28,7 @@ There are numerous payment processors
 
 And surprisingly, this is the case with some payment processors in the most developed markets. And, if you wish to directly integrate with the banks to reduce your payment processing costs, you will most likely encounter “sorry, we do not have automation for that use-case” surprises.
 
-Unless all the payment processors you signed up with provide the necessary automation, code must be written, and a human brain is required for payment operations.
+> Unless all the payment processors you signed up with provide the necessary automation, code must be written, and a human brain is required for payment operations.
 
 ### II. No-code automation may not fulfil all your customer needs.
 
@@ -56,7 +56,7 @@ How much of your requirements will be prioritized in their roadmap?
 
 Say, you wish to add a particular local payment processor in Latin America which is not very popular, nor in the roadmap of the no-code payment provider. Will the provider be flexible enough to get his done for you?
 
-When you are dependent on someone else’s code which you have no control upon, you have to write code.
+> When you are dependent on someone else’s code which you have no control upon, you have to write code.
 
 ## So what is the takeaway?
 
