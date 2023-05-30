@@ -1,4 +1,4 @@
-> Author: Shakthidhar Baskar
+> Author: Shakthidhar Bhaskar
 
 ![](https://superblog.supercdn.cloud/site_cuid_clcr96b0c554951pnt4gir7s48/images/banner-720x430-2-1684270840969-compressed.png)
 
