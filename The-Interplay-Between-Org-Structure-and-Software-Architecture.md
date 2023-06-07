@@ -1,7 +1,10 @@
->By Nishant Joshi and Narayana Aaditya
+> By Nishant Joshi and Narayana Aaditya
+
 
 <div align="center"><i>We shape our buildings; thereafter they shape us<br> - Winston Churchill</i></div>
 <br />
+
+## Architecture shapes Communication
 
 After the destruction of the British Parliament’s Commons Chamber in the Blitz of 1941, the House of Lords debated how it was to be rebuilt. Some saw this as an opportunity to shift to a horseshoe ‘architecture’ but team Churchill argued that they retain the ‘adversarial rectangular pattern’. He believed that the layout itself was a catalyst of the British two party system. Members were either with one side or another, there was no in between. One had to physically walk across the floor in plain view in case they wanted to switch sides. 
 
@@ -17,6 +20,9 @@ After the destruction of the British Parliament’s Commons Chamber in the Blitz
 </div>
 <div align="center"><i>The horseshoe layout</i></div>
 <br/><br/>
+
+## Communication shapes Architecture
+
 The way our buildings are structured influence how we communicate and the way we communicate influences how we build. Perhaps Churchill’s idea was the precursor to Conway’s law:
 <br/><br/>
 
@@ -77,7 +83,7 @@ Notice how this architecture screams out the team’s structure. I’m able to (
 
 This was also around the time that we doubled down on improving performance and reliability. As we were only using SQL, it was obvious that this wasn’t enough to deal with the immense traffic that our system was capable of handling, and we didn’t wish to have a bottleneck on the database. Then, what’s the next logical step? Caching. We started adding infra-level caches using redis and application level caches using in-memory key stores.
 
-## Architecture is fractal
+## Architecture is Fractal
 
 Communication between the pods influenced the high level architecture and communication within the pods influenced the component level architecture.
 
