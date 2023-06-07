@@ -4,7 +4,7 @@
 <div align="center"><i>We shape our buildings; thereafter they shape us<br> - Winston Churchill</i></div>
 <br />
 
-## Architecture shapes Communication
+## Architecture Shapes Communication
 
 After the destruction of the British Parliament’s Commons Chamber in the Blitz of 1941, the House of Lords debated how it was to be rebuilt. Some saw this as an opportunity to shift to a horseshoe ‘architecture’ but team Churchill argued that they retain the ‘adversarial rectangular pattern’. He believed that the layout itself was a catalyst of the British two party system. Members were either with one side or another, there was no in between. One had to physically walk across the floor in plain view in case they wanted to switch sides. 
 
@@ -21,7 +21,7 @@ After the destruction of the British Parliament’s Commons Chamber in the Blitz
 <div align="center"><i>The horseshoe layout</i></div>
 <br/><br/>
 
-## Communication shapes Architecture
+## Communication Shapes Architecture
 
 The way our buildings are structured influence how we communicate and the way we communicate influences how we build. Perhaps Churchill’s idea was the precursor to Conway’s law:
 <br/><br/>
