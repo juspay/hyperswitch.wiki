@@ -125,6 +125,9 @@ Maybe the worst mistake you can make is to optimize something that should not ex
 
 <br/>
 
+---
+- Want to contribute? Check out some of our [good first issues here.](https://github.com/juspay/hyperswitch/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22)
+- Try Hyperswitch. [Get your API keys here.](https://app.hyperswitch.io/)
 
 
 
