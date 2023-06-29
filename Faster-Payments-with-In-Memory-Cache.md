@@ -2,11 +2,13 @@
 
 ## Paying with cache
 
-In a transaction system such as payments, the main factor that contributes to increased latency and occasional downtimes are the database calls. Therefore, it is crucial to minimize the number of these calls as much as possible. One common approach to achieve this (with Redis) involves converting the data into a serialized format, transmitting it over the network, and then deserializing it. However, this process also introduces additional latency. As a result, employing an in-memory cache can significantly enhance the system's performance.
+In a transaction system such as payments, the main factor that contributes to increased latency and occasional downtimes are the database calls. Therefore, it is crucial to minimize the number of these calls as much as possible. One common approach to achieve this would be caching with redis which involves serializing and transmitting data over the network and getting it through the network and deserializing while fetching. However, this process also introduces additional latency. As a result, employing an in-memory cache can significantly enhance the system's performance.
 
 ## How do we implement this? (Rust)
 
-Rust’s type system doesn’t allow you to insert different types into the hashmap. So the natural way to go about solving this is to serialize the data into a string and insert it into the hash map to then deserialize the data (while fetching) into the respective type. While this is a feasible solution, it’s a CPU intensive task.
+A common way to implement this is having a global static hashmap in the binary but the catch is that Rust’s type system doesn’t allow you to insert different types into the hashmap.
+
+So the natural way to go about solving this is to serialize the data into a string and insert it into the hash map to then deserialize the data (while fetching) into the respective type. While this is a feasible solution, it’s a CPU intensive task.
 
 To bend the rules and store any kind of type, we would need a generic interface. That’s where the `Any` trait from the standard library allows us to dynamically typecast any kind of type and allows you to downcast it into any type. Since it only involves comparing `type_id` and an allocation on the heap, it’s not a CPU intensive task. We saw a performance improvement of almost 5x for a sample data. In the ser-de kind of cache we observed a quadratic increase with data size while this method maintained a linear increase. 
 
