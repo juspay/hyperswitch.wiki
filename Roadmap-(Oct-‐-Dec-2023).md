@@ -20,8 +20,8 @@ Our core values have pretty much remained the same since the early days and here
 
 ## Themes for Roadmap
 There a lot of problems to be solved in payments, but our majority of our current focus falls under 5 themes below. We intend to add more themes as the community grows further
-* **Developer Experience:**
+* **Developer Experience:** 
 * **Reducing Payment Costs:**
 * **Improving Authorization Rates:**
 * **Reducing Payment Operations:** 
-* **Community Feature Requests:** Most of our community feature requests falls under one of the above themes, but we still keep this as a separate theme because one of our goals to better understand the problem and potential solutions from the community before scheduling actual feature work.
+* **Community Feature Requests:** Most of our community feature requests falls under one of the above themes, but we still keep this as a separate theme because one of our goals to explore and better understand new problem statements from the community before scheduling actual feature work.
