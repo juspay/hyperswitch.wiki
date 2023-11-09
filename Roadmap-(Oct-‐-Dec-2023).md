@@ -4,9 +4,6 @@ Before the beginning of every quarter we come together to develop the next roadm
 
 And as always, we listen to your feedback and adapt our plans if needed.
 
-#### Want to contribute to the roadmap?
-[Submit an idea or feature request here](https://github.com/juspay/hyperswitch/discussions/categories/ideas-feature-requests) with a simple explanation on `What?` and `Why?` included.
-
 Legend | Description
 -- | --
 🟩 | Work completed
@@ -60,3 +57,6 @@ There a lot of problems to be solved in payments, but our majority of our curren
 * 🟧 Open sourcing Control Centre (Hyperswitch dashboard) for self-hosting
 * 🟩 Open sourcing Web checkout (Hyperswitch Unified Checkout) for self-hosting
 * 🟧 Direct bank integration - Bank of America
+
+#### Want to contribute to the roadmap?
+[Submit an idea or feature request here](https://github.com/juspay/hyperswitch/discussions/categories/ideas-feature-requests) with a simple explanation on `What?` and `Why?` included.
