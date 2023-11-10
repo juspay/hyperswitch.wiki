@@ -18,12 +18,12 @@ There a lot of problems to be solved in payments, but our majority of our curren
 * 👍 **Reducing Payment Operations:** Managing payments across multiple countries, currencies and processors should not add to the administrative burden on businesses. Hence Hyperswitch intends to eliminate all such operational burden so that businesses can focus on the core activities.
 * 🌎 **Community Feature Requests:** Most of our community feature requests falls under one of the above themes, but we still keep this as a separate theme because one of our goals to explore new problem statements and themes from the community before scheduling actual feature work.
 
-Legend | Description
--- | --
-🟩 | Work completed
-🟧 | Work in progress
-🟥 | Work not started
-💪 | Stretch target
+  Legend | Description
+  -- | --
+  🟩 | Work completed
+  🟧 | Work in progress
+  🟥 | Work not started
+  💪 | Stretch target
 
 
 ### Developer Experience
