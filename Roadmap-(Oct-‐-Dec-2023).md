@@ -28,16 +28,16 @@ There a lot of problems to be solved in payments, but our majority of our curren
 
 ### Developer Experience
 * 🟩 Installation scripts for cloud deployment using EKS (on AWS)
-* 🟧 AWS menu driven Hyperswitch installation support
 * 🟩 Publish developer documentation for self-hosting Hyperswitch
-* 🟧 Optimizing Hyperswitch application overhead from 30ms to 20ms
 * 🟩 Hyperswitch Woocommerce plugin for Wordpress users
+* 🟧 AWS menu driven Hyperswitch installation support
+* 🟧 Optimizing Hyperswitch application overhead from 30ms to 20ms
 
 ### Reducing Payment Costs
-* 🟧 Specialized low cost processor integration - Helcim
-* 🟧 Open sourcing Smart Routing Framework for self hosting 
 * 🟩 Reduce chargeback costs by enabling Signifyd and Riskified (Fraud and Risk provider)
 * 🟩 Support for Gocardless bank direct debits
+* 🟧 Specialized low cost processor integration - Helcim
+* 🟧 Open sourcing Smart Routing Framework for self hosting
 * 🟧 Support Plaid for ACH account verification
 * 🟥 Direct bank integration - Wells Fargo
 * 🟧 Enabling surcharge for specific payment methods to promote low cost payment methods among users
@@ -49,14 +49,14 @@ There a lot of problems to be solved in payments, but our majority of our curren
 * 💪 Improve authorization rates for bank payments through Open banking integration for UK/EU
 
 ### Reducing Payment Operations Authorization Rates
-* 🟧 Support for exporting hyperswitch data to third party data warehouse 
 * 🟩 System health metrics monitoring module on Hyperswitch Control Centre
+* 🟧 Support for exporting hyperswitch data to third party data warehouse 
 * 🟧 Audit trail visibility for Payments, Refunds, Disputes on Hyperswitch Control Centre
 
 ### Community Feature Requests
+* 🟩 Open sourcing Web checkout (Hyperswitch Unified Checkout) for self-hosting
 * 🟧 Open sourcing Card Vault application code for self-hosting
 * 🟧 Open sourcing Control Centre (Hyperswitch dashboard) for self-hosting
-* 🟩 Open sourcing Web checkout (Hyperswitch Unified Checkout) for self-hosting
 * 🟧 Direct bank integration - Bank of America
 
 #### Want to contribute to the roadmap?
