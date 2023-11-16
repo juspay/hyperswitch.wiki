@@ -27,34 +27,34 @@ There a lot of problems to be solved in payments, but our majority of our curren
 
 
 ### Developer Experience
-* 🟩 Installation scripts for cloud deployment using EKS (on AWS)
-* 🟩 Publish developer documentation for self-hosting Hyperswitch
-* 🟩 Hyperswitch Woocommerce plugin for Wordpress users
+* 🟩 Installation scripts for cloud deployment using EKS (on AWS). [Try the installation from here](https://opensource.hyperswitch.io/deploy-hyperswitch-on-aws/deploy-app-server)
+* 🟩 Publish developer documentation for self-hosting Hyperswitch. [Checkout the documentation here](https://opensource.hyperswitch.io/)
+* 🟩 Hyperswitch Woocommerce plugin for Wordpress users. [Install the Woocommerce plugin](https://hyperswitch.io/docs/sdkIntegrations/wooCommercePlugin/wooCommercePluginOverview)
 * 🟧 AWS menu driven Hyperswitch installation support
 * 🟧 Optimizing Hyperswitch application overhead from 30ms to 20ms
 
 ### Reducing Payment Costs
-* 🟩 Reduce chargeback costs by enabling Signifyd and Riskified (Fraud and Risk provider)
-* 🟩 Support for Gocardless bank direct debits
+* 🟩 Reduce chargeback costs by enabling Signifyd and Riskified (Fraud and Risk provider). Try it out by[signing up for hyperswitch](https://app.hyperswitch.io/register)
+* 🟩 Support for Gocardless bank direct debits. Try it out by[signing up for hyperswitch](https://app.hyperswitch.io/register)
 * 🟧 Specialized low cost processor integration - Helcim
 * 🟧 Open sourcing Smart Routing Framework for self hosting
 * 🟧 Support Plaid for ACH account verification
-* 🟥 Direct bank integration - Wells Fargo
 * 🟧 Enabling surcharge for specific payment methods to promote low cost payment methods among users
+* 🟥 Direct bank integration - Wells Fargo
 
 ### Improving Authorization Rates
-* 🟩 Smart retry with 3DS for fraud declined payments
+* 🟩 Smart retry with 3DS for fraud declined payments. [Learn more about the feature](https://hyperswitch.io/docs/features/smartRetries)
 * 🟧 Paypal Vault flows for improving repeat user experience
 * 💪 Enhancing 3DS experience with Delegated Authentication and Visa''s Digital Authentication Framework (for SCA markets)
 * 💪 Improve authorization rates for bank payments through Open banking integration for UK/EU
 
 ### Reducing Payment Operations Authorization Rates
-* 🟩 System health metrics monitoring module on Hyperswitch Control Centre
+* 🟧 System health metrics monitoring module on Hyperswitch Control Centre
 * 🟧 Support for exporting hyperswitch data to third party data warehouse 
 * 🟧 Audit trail visibility for Payments, Refunds, Disputes on Hyperswitch Control Centre
 
 ### Community Feature Requests
-* 🟩 Open sourcing Web checkout (Hyperswitch Unified Checkout) for self-hosting
+* 🟩 Open sourcing Web checkout (Hyperswitch Unified Checkout) for self-hosting. [Try it out here](https://opensource.hyperswitch.io/deploy-hyperswitch-on-aws/deploy-app-server)
 * 🟧 Open sourcing Card Vault application code for self-hosting
 * 🟧 Open sourcing Control Centre (Hyperswitch dashboard) for self-hosting
 * 🟧 Direct bank integration - Bank of America
