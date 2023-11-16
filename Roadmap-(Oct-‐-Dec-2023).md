@@ -34,8 +34,8 @@ There a lot of problems to be solved in payments, but our majority of our curren
 * 🟧 Optimizing Hyperswitch application overhead from 30ms to 20ms
 
 ### Reducing Payment Costs
-* 🟩 Reduce chargeback costs by enabling Signifyd and Riskified (Fraud and Risk provider). Try it out by[signing up for hyperswitch](https://app.hyperswitch.io/register)
-* 🟩 Support for Gocardless bank direct debits. Try it out by[signing up for hyperswitch](https://app.hyperswitch.io/register)
+* 🟩 Reduce chargeback costs by enabling Signifyd and Riskified (Fraud and Risk provider). [Try it out by signing up for hyperswitch](https://app.hyperswitch.io/register)
+* 🟩 Support for Gocardless bank direct debits. [Try it out by signing up for hyperswitch](https://app.hyperswitch.io/register)
 * 🟧 Specialized low cost processor integration - Helcim
 * 🟧 Open sourcing Smart Routing Framework for self hosting
 * 🟧 Support Plaid for ACH account verification
