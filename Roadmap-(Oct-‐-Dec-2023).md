@@ -48,7 +48,7 @@ There a lot of problems to be solved in payments, but our majority of our curren
 * 💪 Enhancing 3DS experience with Delegated Authentication and Visa''s Digital Authentication Framework (for SCA markets)
 * 💪 Improve authorization rates for bank payments through Open banking integration for UK/EU
 
-### Reducing Payment Operations Authorization Rates
+### Reducing Payment Operations Rates
 * 🟧 System health metrics monitoring module on Hyperswitch Control Centre
 * 🟧 Support for exporting hyperswitch data to third party data warehouse 
 * 🟧 Audit trail visibility for Payments, Refunds, Disputes on Hyperswitch Control Centre
@@ -58,6 +58,8 @@ There a lot of problems to be solved in payments, but our majority of our curren
 * 🟩 Open sourcing Card Vault application code for self-hosting [Try it out here](https://opensource.hyperswitch.io/hyperswitch-open-source/deploy-hyperswitch-on-aws/deploy-card-vault)
 * 🟩 Open sourcing Control Centre (Hyperswitch dashboard) for self-hosting [Try it out here](https://opensource.hyperswitch.io/hyperswitch-open-source/deploy-hyperswitch-on-aws/deploy-control-center/standalone-control-center-deployment-for-prototyping)
 * 🟧 Direct bank integration - Bank of America
+* 💪 Open sourcing Fraud and Risk Management Integrations
+* 💪 Open sourcing Payouts module
 
 #### Want to contribute to the roadmap?
 [Submit an idea or feature request here](https://github.com/juspay/hyperswitch/discussions/categories/ideas-feature-requests) with a simple explanation on `What?` and `Why?` included.
