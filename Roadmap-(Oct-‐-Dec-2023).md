@@ -37,7 +37,7 @@ There a lot of problems to be solved in payments, but our majority of our curren
 * 🟩 Reduce chargeback costs by enabling Signifyd and Riskified (Fraud and Risk provider). [Try it out by signing up for hyperswitch](https://app.hyperswitch.io/register)
 * 🟩 Support for Gocardless bank direct debits. [Try it out by signing up for hyperswitch](https://app.hyperswitch.io/register)
 * 🟧 Specialized low cost processor integration - Helcim
-* 🟧 Open sourcing Smart Routing Framework for self hosting
+* 🟩 Open sourcing Smart Routing Framework for self hosting
 * 🟧 Support Plaid for ACH account verification
 * 🟧 Enabling surcharge for specific payment methods to promote low cost payment methods among users
 * 🟥 Direct bank integration - Wells Fargo
@@ -55,8 +55,8 @@ There a lot of problems to be solved in payments, but our majority of our curren
 
 ### Community Feature Requests
 * 🟩 Open sourcing Web checkout (Hyperswitch Unified Checkout) for self-hosting. [Try it out here](https://opensource.hyperswitch.io/deploy-hyperswitch-on-aws/deploy-app-server)
-* 🟧 Open sourcing Card Vault application code for self-hosting
-* 🟧 Open sourcing Control Centre (Hyperswitch dashboard) for self-hosting
+* 🟩 Open sourcing Card Vault application code for self-hosting [Try it out here](https://opensource.hyperswitch.io/hyperswitch-open-source/deploy-hyperswitch-on-aws/deploy-card-vault)
+* 🟩 Open sourcing Control Centre (Hyperswitch dashboard) for self-hosting [Try it out here](https://opensource.hyperswitch.io/hyperswitch-open-source/deploy-hyperswitch-on-aws/deploy-control-center/standalone-control-center-deployment-for-prototyping)
 * 🟧 Direct bank integration - Bank of America
 
 #### Want to contribute to the roadmap?
