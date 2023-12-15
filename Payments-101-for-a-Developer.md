@@ -43,7 +43,7 @@ All transactions are aggregated under the Payment Processors' master MID, and th
 
 The flipside of payment processors is that merchants are dependent on them for all things payments - costs, types of payment methods accepted, successful authorization, even the payments page user interface.
 
-(To know more about payment processors in the US, read our [blog here](https://blog.hyperswitch.io/top-international-payment-gateways-processors-for-us-merchants-clciukvel283611kmw10cos5ps/)).
+(To know more about payment processors in the US, read our [blog here](https://hyperswitch.io/blog/top-international-payment-gateways-processors-for-usa-merchants)).
 
 ## PCI Compliance
 `Payment card industry` (PCI) compliance is mandated by card companies to help ensure the security of card transactions in the payments industry. Any merchant that wants to process, store or transmit credit card data must be PCI compliant, according to the PCI Compliance Security Standard Council.
