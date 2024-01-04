@@ -1,1 +1,0 @@
-[Roadmap](https://github.com/juspay/hyperswitch/wiki/Roadmap-(Oct-%E2%80%90-Dec-2023))
