@@ -9,7 +9,7 @@ In overall, you can expect high velocity changes for the `App Server` and `Web C
 ## For Contributors
 We are in the process of further strengthening our processes for accepting Open Source contributions. If you are forking and customizing Hyperswitch, the code will have be reviewed, merged and tested by the Hyperswitch maintainers to guarantee backward compatibility in future releases.
 
-- Contributions towards `adding a new connector` will get reviewed and merged with 3-4 weeks turnaround time
+- Contributions towards `adding a new connector` will get reviewed within 3-4 weeks turnaround time
 - Contributions towards the 'core payment flows', 'upgrades to existing connectors', 'Web client feature additions', 'Control centre feature additions' might take longer time for review and merge.
 
 # Stable Releases
