@@ -27,6 +27,6 @@ If the release includes any critical fix, we will make announcements on our [Com
 
 # Nightly Releases
 
-Our Continuous deployment engine automatically updates the `nightly releases` on a daily/ weekly basis. The `nightly releases` are developer builds which are not officially tested and deployed for production use (alpha).
+Our Continuous deployment engine automatically updates the `nightly releases` on a daily/ weekly basis. The `nightly releases` are developer builds which are not officially tested, nor deployed for production use (alpha).
 
 **It is strongly recommended not to use nightly release versions on production environment**
