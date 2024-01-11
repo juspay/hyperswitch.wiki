@@ -1,5 +1,5 @@
 # Overview
-Ever since Hyperswitch has transformed from an Open-core model to a fully open-source model, we have made some very important changes to our release process.
+Since December 2023, Hyperswitch transformed from an `Open-core` to a `100% Open-source` principle, we have made some very important changes to our release process.
 
 ## For Users
 If you are looking to use Hyperswitch in your environment, you can deploy Hyperswitch Components and track our [Releases page](https://github.com/juspay/hyperswitch/releases) for monthly updates. 
