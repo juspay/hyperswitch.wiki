@@ -21,10 +21,12 @@ The stable releases to Hyperswitch App Server are announced on a monthly basis o
 - Database migrations
 - Compatible versions of the Control Centre, Web Client, Card Vault, Woocommerce plugin
 
-It is highly recommended to sync only with specified compatible versions of all the 5 components for reliable deployment.
+**It is highly recommended to sync only with specified compatible versions of all the 5 components for reliable deployment.**
 
 If the release includes any critical fix, we will make announcements on our [Community Discussions page](https://github.com/juspay/hyperswitch/discussions)
 
 # Nightly Releases
 
-Our Continuous deployment engine automatically updates the `nightly releases` on a daily/ weekly basis. The `nightly releases` are developer builds which are not officially tested and deployed for production use (alpha)
+Our Continuous deployment engine automatically updates the `nightly releases` on a daily/ weekly basis. The `nightly releases` are developer builds which are not officially tested and deployed for production use (alpha).
+
+**It is strongly recommended not to use nightly release versions on production environment**
