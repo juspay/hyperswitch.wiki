@@ -10,7 +10,7 @@ In overall, you can expect high velocity changes for the `App Server` and `Web C
 We are in the process of further strengthening our processes for accepting Open Source contributions. If you are forking and customizing Hyperswitch, the code will have be reviewed, merged and tested by the Hyperswitch maintainers to guarantee backward compatibility in future releases.
 
 - Contributions towards `adding a new connector` will get reviewed within 3-4 weeks turnaround time
-- Contributions towards the 'core payment flows', 'upgrades to existing connectors', 'Web client feature additions', 'Control centre feature additions' might take longer time for review and merge.
+- Contributions towards the `core payment flows`, `upgrades to existing connectors`, `Web client feature additions`, `Control centre feature additions` might take longer time for review and merge.
 
 # Stable Releases
 The stable releases to Hyperswitch App Server are announced on a monthly basis on [Releases page](https://github.com/juspay/hyperswitch/releases). This will include notes on 
@@ -23,7 +23,7 @@ The stable releases to Hyperswitch App Server are announced on a monthly basis o
 
 **It is highly recommended to sync only with specified compatible versions of all the 5 components for reliable deployment.**
 
-If the release includes any critical fix, we will make announcements on our [Community Discussions page](https://github.com/juspay/hyperswitch/discussions)
+If the release includes any critical fix, we will make announcements on our [Community Discussions page](https://github.com/juspay/hyperswitch/discussions). Please ensure that you watch our Github Discussions page for regular updates.
 
 # Nightly Releases
 
