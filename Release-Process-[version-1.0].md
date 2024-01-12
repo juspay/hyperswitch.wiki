@@ -4,7 +4,7 @@ Since December 2023, Hyperswitch has transformed from an `Open-core` to a `100% 
 ## For Users
 If you are looking to use Hyperswitch in your environment, you can deploy Hyperswitch Components and track our [Releases page](https://github.com/juspay/hyperswitch/releases) for monthly updates. 
 
-In general, you can expect high velocity changes for the `App Server` and `Web Client`. Whereas the 'Control Centre', `Card Vault` and WooCommerce plugin will encounter medium to low velocity changes.
+In general, you can expect high velocity changes for the `App Server` and `Web Client`. Whereas the `Control Centre`, `Card Vault` and WooCommerce plugin will encounter medium to low velocity changes.
 
 ## For Contributors
 We are in the process of further strengthening our processes for accepting Open Source contributions. If you are forking and customizing Hyperswitch, the code will have to be reviewed, merged and tested by the Hyperswitch maintainers to guarantee backward compatibility in future releases.
