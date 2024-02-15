@@ -1,4 +1,3 @@
-# Git Quiz
 Welcome to the Git quiz! Here's a quick litmus test for anyone looking to contribute to Hyperswitch or any open source repository in general. This quiz encapsulates basic concepts that you'd need to get started. Haffun!
 
 1. Which of the following commands are used to go to a different existing branch?
