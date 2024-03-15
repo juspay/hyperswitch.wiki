@@ -32,3 +32,7 @@ The recruitment team will provide comprehensive explanations regarding these fin
 You can expect a decision within a week of the final interview round and our recruitment team will reach out to you with the same. On completion of hiring formalities, we'll take you through a technical onboarding with the other new joinees to get you up to speed with everything we're doing at Hyperswitch!
 #  Diversity statement
 At Hyperswitch, we celebrate diversity with talent as much as we do with payments. Our teams consist of individuals from diverse professional and cultural backgrounds, fostering an inclusive and supportive environment. We encourage everyone to share and be proud of their unique perspectives, contributing to our collective success.
+
+<div align="center">
+<img src='https://github.com/juspay/hyperswitch/assets/115226524/e1fc0504-712a-4618-aa1c-d976a49a760b' width="40%" />
+</div>
