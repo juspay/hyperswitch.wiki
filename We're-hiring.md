@@ -28,6 +28,6 @@ Our team will periodically review your approach, ideas and solutions and revert 
 The final stages typically consist of one behavioral interview and two technical rounds. The technical interviews may vary based on your expertise and level, such as Backend, Frontend, Android, etc. 
 The recruitment team will provide comprehensive explanations regarding these final rounds tailored to your situation.
 ## ✅ Decision & onboarding
-You can expect a decision within a week of the final interview round and our recruitment team will reach out to you with the same
+You can expect a decision within a week of the final interview round and our recruitment team will reach out to you with the same. On completion of hiring formalities, we'll take you through a technical onboarding with the other new joinees to get you up to speed with everything we're doing at Hyperswitch!
 #  Diversity statement
 At Hyperswitch, we celebrate diversity. Our teams consist of individuals from diverse professional and cultural backgrounds, fostering an inclusive and supportive environment. We encourage everyone to share and be proud of their unique perspectives, contributing to our collective success.
