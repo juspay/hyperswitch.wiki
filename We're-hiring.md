@@ -1,8 +1,6 @@
 Here’s an overview of the problems we are solving at Hyperswitch, how we go about it and why you should consider joining our team.
 
-Hyperswitch is an open source payment infrastructure solution that helps businesses access the entire payment ecosystem with a single API. We help businesses reduce effort to manage payment operations, solve business and technical problems, and provide integrations with over 50 payment processors and 100+ payment methods. We believe payments should be built like systems software which is why Hyperswitch is built with Rust.
-
-The payment ecosystem today is dominated by closed systems, facing increasing diversity and becoming expensive for businesses. These problems can only be solved by open systems. The payments ecosystem needs a trusted unifier like Linux and that is what Hyperswitch is all about. You can learn more about Hyperswitch [here](https://docs.hyperswitch.io/about-hyperswitch/readme).
+We believe payments should be built like systems software which is why Hyperswitch is built with Rust. The payment ecosystem today is dominated by closed systems, facing increasing diversity and becoming expensive for businesses. These problems can only be solved by open systems. The payments ecosystem needs a trusted unifier like Linux and that is what Hyperswitch is all about. You can learn more about Hyperswitch [here](https://docs.hyperswitch.io/about-hyperswitch/readme).
 
 # Hiring process
 Do you resonate with the vision to build a Linux-like infrastructure for payments? Awesome! We have put a lot of thought into creating a hiring process and it is designed to provide insights into our work environment, the challenges you'll face, and understand whether collaborating with the Hyperswitch team excites you.
@@ -30,4 +28,4 @@ The recruitment team will provide comprehensive explanations regarding these fin
 ## ✅ Decision & onboarding
 You can expect a decision within a week of the final interview round and our recruitment team will reach out to you with the same. On completion of hiring formalities, we'll take you through a technical onboarding with the other new joinees to get you up to speed with everything we're doing at Hyperswitch!
 #  Diversity statement
-At Hyperswitch, we celebrate diversity. Our teams consist of individuals from diverse professional and cultural backgrounds, fostering an inclusive and supportive environment. We encourage everyone to share and be proud of their unique perspectives, contributing to our collective success.
+At Hyperswitch, we celebrate diversity with talent as much as we do with payments. Our teams consist of individuals from diverse professional and cultural backgrounds, fostering an inclusive and supportive environment. We encourage everyone to share and be proud of their unique perspectives, contributing to our collective success.
