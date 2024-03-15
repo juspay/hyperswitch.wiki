@@ -4,7 +4,7 @@ We believe payments should be built like systems software which is why Hyperswit
 
 # Hiring process
 
-## Do you resonate with the vision to build a Linux-like infrastructure for payments?
+## Want to build the Linux-like infra for payments?
 Awesome! We have put a lot of thought into creating a hiring process and it is designed to provide insights into our work environment, the challenges you'll face, and understand whether collaborating with the Hyperswitch team excites you.
 
 ## What do we look for in a Developer?
