@@ -5,16 +5,17 @@ We believe payments should be built like systems software which is why Hyperswit
 # Hiring process
 
 ## Excited to build a Linux-like infra for payments?
-Awesome! We have put a lot of thought into creating a hiring process and it is designed to provide insights into our work environment, the challenges you'll face, and understand whether collaborating with the Hyperswitch team excites you.
+Awesome! We recently designed a hiring process to provide first hand insights into our work environment, the challenges you'll face, and understand whether collaborating with the Hyperswitch team excites you.
 
 ## What do we look for in a Developer?
 We are looking to hire passionate engineers for our Rust-Developer and React-Developer tracks on a rolling basis so there are no specific deadlines for submitting your application.
 
+## What do we **do not** look for in a Developer?
 Hyperswitch is looking to hire developers across all levels so there is no bar on your current experience. Most of our early engineers passionately picked up Rust for the first time with Hyperswitch. The only prerequisites are your passion for solving hard engineering problems on a global scale and a deep appreciation for open source software.
 
 While we prefer our full-time hires to work on-site, we are open to working with you remotely on a part time or a contractual basis.
 
-Since Hyperswitch is completely open source, our hiring happens over GitHub for the most part but if you're nearby, you're more than welcome to visit our office for some in-person discussions. 
+Since Hyperswitch is completely open source, we intend to hire over GitHub for the most part but if you're nearby, you're more than welcome to visit our office for some in-person discussions.
 
 Here’s are the steps to apply:
 ## 🗒️ Pick a problem
