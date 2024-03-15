@@ -25,11 +25,14 @@ You can then fill out this [google form](https://forms.gle/QQfA5fdG37QvCDio8) to
 You can now begin to work on the problem statement of your choice and create issues to let us know your progress. Feel free to reach out to us on [Discord](https://discord.gg/wJZ7DVW8mm) if you have any queries and we’ll respond as soon as we can.
 
 Our team will periodically review your approach, ideas and solutions and revert to you with the next steps of the process.
-## 🧑‍💻 Formal Coding Round and Interviews 
-The final stages typically consist of one behavioral interview and two technical rounds. The technical interviews may vary based on your expertise and level, such as Backend, Frontend, Android, etc. 
-The recruitment team will provide comprehensive explanations regarding these final rounds tailored to your situation.
+
+## 🧑‍💻 Formal coding round and interviews 
+The final stages typically consist of one behavioral interview and two technical rounds. The technical interviews may vary based on your expertise and level, such as Backend, Web or Android, etc. 
+Once you reach this stage of the process, our recruitment team will reachout to you and provide comprehensive explanations regarding these final rounds tailored to your situation.
+
 ## ✅ Final Decision & Onboarding
 You can expect a decision within a week of the final interview round and our recruitment team will reach out to you with the same. On completion of hiring formalities, we'll take you through a technical onboarding with the other new joinees to get you up to speed with everything we're doing at Hyperswitch!
+
 #  Diversity statement
 At Hyperswitch, we celebrate diversity with talent as much as we do with payments. Our teams consist of individuals from diverse professional and cultural backgrounds, fostering an inclusive and supportive environment. We encourage everyone to share and be proud of their unique perspectives, contributing to our collective success.
 
