@@ -3,9 +3,12 @@ Here’s an overview of the problems we are solving at Hyperswitch, how we go ab
 We believe payments should be built like systems software which is why Hyperswitch is built with Rust. The payment ecosystem today is dominated by closed systems, facing increasing diversity and becoming expensive for businesses. These problems can only be solved by open systems. The payments ecosystem needs a trusted unifier like Linux and that is what Hyperswitch is all about. You can learn more about Hyperswitch [here](https://docs.hyperswitch.io/about-hyperswitch/readme).
 
 # Hiring process
-Do you resonate with the vision to build a Linux-like infrastructure for payments? Awesome! We have put a lot of thought into creating a hiring process and it is designed to provide insights into our work environment, the challenges you'll face, and understand whether collaborating with the Hyperswitch team excites you.
 
-We are looking to hire passionate engineers for our Rust and React tracks on a rolling basis so there are no specific deadlines for submitting your application.
+## **Do you resonate with the vision to build a Linux-like infrastructure for payments? **
+Awesome! We have put a lot of thought into creating a hiring process and it is designed to provide insights into our work environment, the challenges you'll face, and understand whether collaborating with the Hyperswitch team excites you.
+
+## **What do we look for in a Developer?**
+We are looking to hire passionate engineers for our Rust-Developer and React-Developer tracks on a rolling basis so there are no specific deadlines for submitting your application.
 
 Hyperswitch is looking to hire developers across all levels so there is no bar on your current experience. Most of our early engineers passionately picked up Rust for the first time with Hyperswitch. The only prerequisites are your passion for solving hard engineering problems on a global scale and a deep appreciation for open source software.
 
