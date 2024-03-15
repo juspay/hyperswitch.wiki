@@ -1,5 +1,3 @@
-# Join Us
-
 Here’s an overview of the problems we are solving at Hyperswitch, how we go about it and why you should consider joining our team.
 
 Hyperswitch is an open source payment infrastructure solution that helps businesses access the entire payment ecosystem with a single API. We help businesses reduce effort to manage payment operations, solve business and technical problems, and provide integrations with over 50 payment processors and 100+ payment methods. We believe payments should be built like systems software which is why Hyperswitch is built with Rust.
