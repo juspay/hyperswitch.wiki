@@ -1,6 +1,6 @@
 Hyperswitch is building the next-gen payments platform for the world, and we're searching for talented engineers to join our crew!
 
-It is going to be a long read below. **Here is your TLDR**:![tldr](https://www.canva.com/design/DAF_ri_bXG0/8tK_BMfg9LfFQ9pntoH6vA/edit?utm_content=DAF_ri_bXG0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+It is going to be a long read below. **Here is your TLDR**:
 1. Go to GitHub Discussions and bookmark our [Hiring Challenge](https://github.com/juspay/hyperswitch/discussions/categories/hiring-challenge). 
 2. Look out for problem statements every week, and just get your code cracking when you find a problem one that speaks to you. 
 3. Submit your application [here](https://forms.gle/QQfA5fdG37QvCDio8)
