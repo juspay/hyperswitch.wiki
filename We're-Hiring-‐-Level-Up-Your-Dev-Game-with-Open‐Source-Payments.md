@@ -14,7 +14,7 @@ It is going to be a long read below. **So here is your TLDR**
 
 <img width="921" alt="image" src="https://github.com/juspay/hyperswitch/assets/163340734/eed7177b-1b11-44e7-9524-dc2d22c53471">
 
-Let's now move to the long story (_which we recommend you should read_): 
+Let's now move on to the long story (_which we recommend you should read_): 
 
 The global payment ecosystem today is dominated by closed systems, facing increasing diversity and becoming expensive for businesses. These problems can only be solved by open systems. The payments ecosystem needs a trusted unifier / orchestrator and that is what Hyperswitch is all about. You can learn more about Hyperswitch [here](https://docs.hyperswitch.io/about-hyperswitch/readme).
 
