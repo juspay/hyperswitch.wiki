@@ -51,3 +51,7 @@ You can expect a decision within a week of the final interview round. We’re qu
 At Hyperswitch, we celebrate diversity with talent as much as we do with payments. Our teams consist of individuals from diverse professional and cultural backgrounds, fostering an inclusive and supportive environment. We encourage everyone to share and be proud of their unique perspectives, contributing to our collective success.
 
 P.S. While we prefer our full-time hires to work on-site (at our Bangalore, India HQ), we are open to working with you remotely on a part time or a contractual basis.
+
+![image](https://github.com/juspay/hyperswitch/assets/163340734/931e9016-53ed-4f04-b3a5-60403d248843)
+
+
