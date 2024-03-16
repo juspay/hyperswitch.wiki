@@ -1,14 +1,18 @@
-Hyperswitch is building the next-gen payments platform for the world, and we're searching for talented engineers to join our crew!
+Hyperswitch, powered by Juspay, is building the next-gen payments platform for the world, and we're searching for talented engineers to join our crew. Juspay solved for Indian payments sector for the last 10 years, building frameworks, platforms, products and infrastructure which power 100 Mn transactions per day, with an annualized TPV of $500Bn. 
+
+With Hyperswitch, we are now on a mission to build a systems software for the global payments ecosystem. Why? Because we believe in a world where transactions don’t come with a side of headaches. Built with the resilience and efficiency of Rust, Hyperswitch is the platform aiming to do for payments what Linux did for operating systems: open it up, shake it out, and make it better for everyone.
 
 It is going to be a long read below. **Here is your TLDR**:
 1. Go to GitHub Discussions and bookmark our [Hiring Challenge](https://github.com/juspay/hyperswitch/discussions/categories/hiring-challenge). 
 2. Look out for problem statements every week, and just get your code cracking when you find a problem one that speaks to you. 
 3. Submit your application [here](https://forms.gle/QQfA5fdG37QvCDio8)
 4. That's it. Rest is on us. We will evaluate your application --> connect with you --> meet you and if things go well, we will **Hire You**
+5. If you want to know about us, our culture, watch this: https://www.youtube.com/watch?v=tCa4cCV-olw&t
 
-Here is the long story (_which we recommend you read_): 
+<img width="921" alt="image" src="https://github.com/juspay/hyperswitch/assets/163340734/eed7177b-1b11-44e7-9524-dc2d22c53471">
 
-We are on a mission to build a systems software for the global payments ecosystem. Why? Because we believe in a world where transactions don’t come with a side of headaches. Built with the resilience and efficiency of Rust, Hyperswitch is the platform aiming to do for payments what Linux did for operating systems: open it up, shake it out, and make it better for everyone.
+
+Let's now move to the long story (_which we recommend you read_): 
 
 The global payment ecosystem today is dominated by closed systems, facing increasing diversity and becoming expensive for businesses. These problems can only be solved by open systems. The payments ecosystem needs a trusted unifier / orchestrator and that is what Hyperswitch is all about. You can learn more about Hyperswitch [here](https://docs.hyperswitch.io/about-hyperswitch/readme).
 
@@ -50,8 +54,8 @@ You can expect a decision within a week of the final interview round. We’re qu
 #  We Celebrate Diversity.
 At Hyperswitch, we celebrate diversity with talent as much as we do with payments. Our teams consist of individuals from diverse professional and cultural backgrounds, fostering an inclusive and supportive environment. We encourage everyone to share and be proud of their unique perspectives, contributing to our collective success.
 
-P.S. While we prefer our full-time hires to work on-site (at our Bangalore, India HQ), we are open to working with you remotely on a part time or a contractual basis.
 
 ![image](https://github.com/juspay/hyperswitch/assets/163340734/931e9016-53ed-4f04-b3a5-60403d248843)
 
 
+P.S. While we prefer our full-time hires to work on-site (at our Bangalore, India HQ), we are open to working with you remotely on a part time or a contractual basis.
