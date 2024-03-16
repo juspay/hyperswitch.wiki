@@ -1,16 +1,17 @@
-Hyperswitch, powered by Juspay, is building the next-gen payments platform for the world, and we're searching for talented engineers to join our crew. Juspay solved for Indian payments sector for the last 10 years, building frameworks, platforms, products and infrastructure which power 100 Mn transactions per day, with an annualized TPV of $500Bn. 
+[Hyperswitch](https://www.hyperswitch.io/), powered by [Juspay](https://juspay.in/), is building the next-gen payments platform for the world and we are searching for talented engineers to join our crew. Juspay solved for Indian payments sector for the last 10 years, building frameworks, platforms, products and infrastructure which power 100 Mn transactions per day, with an annualized TPV of $500Bn. 
 
-With Hyperswitch, we are now on a mission to build a systems software for the global payments ecosystem. Why? Because we believe in a world where transactions don’t come with a side of headaches. Built with the resilience and efficiency of Rust, Hyperswitch is the platform aiming to do for payments what Linux did for operating systems: open it up, shake it out, and make it better for everyone.
+With Hyperswitch, we are now on a mission to build a systems software for the global payments ecosystem. Why? Because we believe in a world where transactions don’t come with a side of headaches. Built with the resilience and efficiency of Rust, Hyperswitch is the platform aiming to do for payments what Linux did for operating systems: open it up, shake it out, and make it better for everyone. We are a team of 1200+ members, from across the globe, who are working towards open source movement. 
 
-It is going to be a long read below. **Here is your TLDR**:
+It is going to be a long read below. **Here is your TLDR** 
+![image](https://github.com/juspay/hyperswitch/assets/163340734/9944bbfa-197e-4397-bace-f020c89b6c46)
+
 1. Go to GitHub Discussions and bookmark our [Hiring Challenge](https://github.com/juspay/hyperswitch/discussions/categories/hiring-challenge). 
 2. Look out for problem statements every week, and just get your code cracking when you find a problem one that speaks to you. 
 3. Submit your application [here](https://forms.gle/QQfA5fdG37QvCDio8)
 4. That's it. Rest is on us. We will evaluate your application --> connect with you --> meet you and if things go well, we will **Hire You**
-5. If you want to know about us, our culture, watch this: https://www.youtube.com/watch?v=tCa4cCV-olw&t
+5. If you want to know about us, our culture, watch this [message by our founder](https://www.youtube.com/watch?v=tCa4cCV-olw&t)
 
 <img width="921" alt="image" src="https://github.com/juspay/hyperswitch/assets/163340734/eed7177b-1b11-44e7-9524-dc2d22c53471">
-
 
 Let's now move to the long story (_which we recommend you read_): 
 
