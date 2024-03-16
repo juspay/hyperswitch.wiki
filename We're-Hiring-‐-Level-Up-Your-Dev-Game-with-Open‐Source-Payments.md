@@ -16,7 +16,7 @@ Since we are shaking up global payments, why not shake up the traditional hiring
 
 We are Not Just Hiring - We are Inviting You to Innovate & Build Open Source Software for the World. 
 
-## Who is this for? 
+# Who is this for? 
 
 * **Passionate Engineers:** You get a thrill out of tackling complex and hard engineering problems and building elegant solutions. 
 * **The Coding Newbie or Seasoned Pro:** We welcome engineers of all experience levels! While _**Rust and React**_ are the technologies we use, your passion for learning and problem-solving is what truly matters. We'll provide the support and resources you need to excel.
