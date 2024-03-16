@@ -1,12 +1,12 @@
 Hyperswitch is building the next-gen payments platform for the world, and we're searching for talented engineers to join our crew!
 
-It is going to be a long read below. **Here is your TLDR**: 
+It is going to be a long read below. **Here is your TLDR**:![tldr](https://www.canva.com/design/DAF_ri_bXG0/8tK_BMfg9LfFQ9pntoH6vA/edit?utm_content=DAF_ri_bXG0&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 1. Go to GitHub Discussions and bookmark our [Hiring Challenge](https://github.com/juspay/hyperswitch/discussions/categories/hiring-challenge). 
 2. Look out for problem statements every week, and just get your code cracking when you find a problem one that speaks to you. 
 3. Submit your application [here](https://forms.gle/QQfA5fdG37QvCDio8)
-4. That's it. Rest is on us. We will evaluate your application --> connect with you --> meet you and if things go well, **Hire You. **
+4. That's it. Rest is on us. We will evaluate your application --> connect with you --> meet you and if things go well, we will **Hire You**
 
-Here is the long story (which we recommend you read): 
+Here is the long story (_which we recommend you read_): 
 
 We are on a mission to build a systems software for the global payments ecosystem. Why? Because we believe in a world where transactions don’t come with a side of headaches. Built with the resilience and efficiency of Rust, Hyperswitch is the platform aiming to do for payments what Linux did for operating systems: open it up, shake it out, and make it better for everyone.
 
