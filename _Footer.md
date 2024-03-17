@@ -1,0 +1,1 @@
+While we prefer our full-time hires to work on-site (at our Bangalore, India HQ), we are open to working with you remotely on a part time or a contractual basis.
