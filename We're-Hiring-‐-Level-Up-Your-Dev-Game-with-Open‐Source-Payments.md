@@ -38,7 +38,7 @@ Explore our engaging **[GitHub Discussions](https://github.com/juspay/hyperswitc
 
 You should then fill out this [google form](https://forms.gle/QQfA5fdG37QvCDio8) to let us know about your participation.
 
-We release problem statements every week - **Bookmark the [GitHub Discussions](https://github.com/juspay/hyperswitch/discussions/categories/hiring-challenge) page ** to stay tuned to each release. 
+We release problem statements every week - Bookmark the [GitHub Discussions](https://github.com/juspay/hyperswitch/discussions/categories/hiring-challenge) page to stay tuned to each release. 
 
 ## ⚙️ Level Up Your Skills
 Solve the problem, document your code with clarity, and don't hesitate to join our active [Discord](https://discord.gg/wJZ7DVW8mm) community if you need guidance. The Hyperswitch team is your coding sensei, always ready to support your journey.
@@ -56,7 +56,7 @@ You can expect a decision within a week of the final interview round. We’re qu
 #  We Celebrate Diversity
 At Hyperswitch, we celebrate diversity with talent as much as we do with payments. Our teams consist of individuals from diverse professional and cultural backgrounds, fostering an inclusive and supportive environment. We encourage everyone to share and be proud of their unique perspectives, contributing to our collective success.
 
-And if you are here already, then we know you are interested. Then what you see below, **Our Core Values** will really inspire you: 
+And if you are here already, then we know you are interested. And what you see below, **Our Core Values** will really inspire you: 
 
 ![image](https://github.com/juspay/hyperswitch/assets/163340734/931e9016-53ed-4f04-b3a5-60403d248843)
 
