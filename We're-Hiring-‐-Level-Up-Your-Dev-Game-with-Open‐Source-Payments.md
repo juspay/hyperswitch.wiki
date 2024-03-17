@@ -60,4 +60,3 @@ And if you are here already, then we know you are interested. And what you see b
 
 ![image](https://github.com/juspay/hyperswitch/assets/163340734/931e9016-53ed-4f04-b3a5-60403d248843)
 
-P.S. While we prefer our full-time hires to work on-site (at our Bangalore, India HQ), we are open to working with you remotely on a part time or a contractual basis.
