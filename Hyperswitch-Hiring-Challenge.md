@@ -58,5 +58,5 @@ At Hyperswitch, we celebrate diversity with talent as much as we do with payment
 
 And if you are here already, then we know you are interested. And what you see below, **Our Core Values** will really inspire you: 
 
-![image](https://github.com/juspay/hyperswitch/assets/163340734/931e9016-53ed-4f04-b3a5-60403d248843)
+![corePrinciples](https://github.com/juspay/hyperswitch/assets/115226524/462372b6-c4ac-474b-8a44-f1e3e6d3e972)
 
