@@ -6,7 +6,7 @@ Because we believe in a world where transactions don’t come with a side of hea
 
 It is going to be a long read below. **So here is your TLDR** 
 
-1. Go to GitHub Discussions and bookmark our [Hiring Challenge](https://github.com/juspay/hyperswitch/discussions/categories/hiring-challenge). 
+1. Go to GitHub Discussions and bookmark our [Hiring Challenge](https://github.com/juspay/hyperswitch/discussions/categories/hyperswitch-hiring-challenge). 
 2. Look out for problem statements every week, and just get your code cracking when you find a problem that speaks to you. 
 3. Submit your application [here](https://forms.gle/QQfA5fdG37QvCDio8)
 4. That's it. Rest is on us. We will evaluate your application --> connect with you --> meet you and if things go well, we will **Hire You**
