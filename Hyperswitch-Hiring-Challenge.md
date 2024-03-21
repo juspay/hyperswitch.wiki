@@ -35,11 +35,11 @@ We are Not Just Hiring - We are Inviting You to Innovate & Build Open Source Sof
 # How to Join Our Quest?
 
 ## 🗒️ Pick Your Challenge
-Explore our engaging **[GitHub Discussions](https://github.com/juspay/hyperswitch/discussions/categories/hiring-challenge)** and pick a payment problem that ignites your coding fire. We offer a variety of challenges, from core payments backend built in Rust, to crafting the ultimate user experience in React.
+Explore our engaging **[GitHub Discussions](https://github.com/juspay/hyperswitch/discussions?discussions_q=is%3Aopen+label%3Ahiring-challenge)** and pick a payment problem that ignites your coding fire. We offer a variety of challenges, from core payments backend built in Rust, to crafting the ultimate user experience in React.
 
 You should then fill out this [google form](https://forms.gle/QQfA5fdG37QvCDio8) to let us know about your participation.
 
-We release problem statements every week - Bookmark the [GitHub Discussions](https://github.com/juspay/hyperswitch/discussions/categories/hiring-challenge) page to stay tuned to each release. 
+We release problem statements every week - Bookmark the [GitHub Discussions](https://github.com/juspay/hyperswitch/discussions?discussions_q=is%3Aopen+label%3Ahiring-challenge) page to stay tuned to each release. 
 
 ## ⚙️ Level Up Your Skills
 Solve the problem, document your code with clarity, and don't hesitate to join our active [Discord](https://discord.gg/wJZ7DVW8mm) community if you need guidance. The Hyperswitch team is your coding sensei, always ready to support your journey.
