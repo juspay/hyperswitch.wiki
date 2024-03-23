@@ -6,7 +6,7 @@ Because we believe in a world where transactions don’t come with a side of hea
 
 It is going to be a long read below. **So here is your TLDR** 
 
-1. Go to GitHub Discussions and bookmark our [Hiring Challenge](https://github.com/juspay/hyperswitch/discussions/categories/hyperswitch-hiring-challenge). 
+1. Go to GitHub Discussions and bookmark our [Hiring Challange](https://github.com/juspay/hyperswitch/discussions?discussions_q=is:open+label:hiring-challenge). 
 2. Look out for problem statements every week [here](https://github.com/juspay/hyperswitch/discussions/categories/hyperswitch-hiring-challenge), and just get started when you find a problem that speaks to you. Alternatively, you can also start with any `good-first-issue`!
 3. Note that you do not necessarily have to raise a PR with the full solution, an approach or a proposal would also do!
 4. Submit your application [here](https://forms.gle/QQfA5fdG37QvCDio8)
