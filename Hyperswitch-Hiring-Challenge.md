@@ -1,4 +1,4 @@
-[Hyperswitch](https://www.hyperswitch.io/), powered by [Juspay](https://juspay.in/), is building the next-gen payments platform for the world and we are looking for talented engineers who can join our crew. Juspay solved for Indian payments sector for the last 10 years, building frameworks, platforms, products and infrastructure which powers 100 Mn transactions per day, with an annualized TPV of $500Bn. 
+[Hyperswitch](https://github.com/juspay/hyperswitch), powered by [Juspay](https://juspay.in/), is building the next-gen payments platform for the world and we are looking for talented engineers who can join our crew. Juspay solved for Indian payments sector for the last 10 years, building frameworks, platforms, products and infrastructure which powers 100 Mn transactions per day, with an annualized TPV of $500Bn. 
 
 With Hyperswitch, we are now on a mission to build a systems software for the global payments ecosystem. **Why?**
 
