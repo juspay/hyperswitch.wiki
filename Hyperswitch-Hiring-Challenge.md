@@ -6,12 +6,13 @@ Because we believe in a world where transactions don’t come with a side of hea
 
 It is going to be a long read below. **So here is your TLDR** 
 
-1. Go to GitHub Discussions and bookmark our [Hiring Challange](https://github.com/juspay/hyperswitch/discussions?discussions_q=is:open+label:hiring-challenge). 
-2. Look out for problem statements every week [here](https://github.com/juspay/hyperswitch/discussions?discussions_q=is:open+label:hiring-challenge), and just get started when you find a problem that speaks to you. Alternatively, you can also start with any `good-first-issue`!
-3. Note that you do not necessarily have to raise a PR with the full solution, an approach or a proposal would also do!
-4. Submit your application [here](https://forms.gle/QQfA5fdG37QvCDio8)
-5. That's it. Rest is on us. We will evaluate your application --> connect with you --> meet you and if things go well, we will **Hire You**
-6. If you want to know more about us, our culture, then watch this [message by our founder](https://www.youtube.com/watch?v=tCa4cCV-olw&t)
+1. Go to GitHub Discussions and bookmark our [Hiring Challenge](https://github.com/juspay/hyperswitch/discussions?discussions_q=is:open+label:hiring-challenge). 
+2. Fork the repo to get started
+3. Pick out a problem statement of your choice from the list [here](https://github.com/juspay/hyperswitch/discussions?discussions_q=is:open+label:hiring-challenge). Alternatively, you can also start with any `good-first-issue`! _New problems come out every week, _
+4. Note that you do not necessarily have to raise a PR with the full solution, an approach or a proposal would also do!
+5. Submit your application [here](https://forms.gle/QQfA5fdG37QvCDio8)
+6. That's it. Rest is on us. We will evaluate your application --> connect with you --> meet you and if things go well, we will **Hire You**
+7. If you want to know more about us, our culture, then watch this [message by our founder](https://www.youtube.com/watch?v=tCa4cCV-olw&t)
 
 <img width="921" alt="image" src="https://github.com/juspay/hyperswitch/assets/163340734/eed7177b-1b11-44e7-9524-dc2d22c53471">
 
