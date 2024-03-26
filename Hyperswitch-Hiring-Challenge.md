@@ -7,7 +7,7 @@ Because we believe in a world where transactions don’t come with a side of hea
 It is going to be a long read below. **So here is your TLDR** 
 
 1. Go to GitHub Discussions and bookmark our [Hiring Challenge](https://github.com/juspay/hyperswitch/discussions?discussions_q=is:open+label:hiring-challenge). 
-2. Fork the repo to get started
+2. Fork the repo to run Hyperswitch in your environment. 
 3. Pick out a problem statement of your choice from the list [here](https://github.com/juspay/hyperswitch/discussions?discussions_q=is:open+label:hiring-challenge). Alternatively, you can also start with any `good-first-issue`! _New problems come out every week, _
 4. Note that you do not necessarily have to raise a PR with the full solution, an approach or a proposal would also do!
 5. Submit your application [here](https://forms.gle/QQfA5fdG37QvCDio8)
