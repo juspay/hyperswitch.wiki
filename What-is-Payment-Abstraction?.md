@@ -1,7 +1,8 @@
-**Introduction**\
+## **Introduction**\
+
 Give your customers the freedom to pay the way they want. With payment abstraction, you can offer a seamless checkout experience, no matter where your buyers are or how they prefer to pay.
 
-**What is Payment Abstraction?**
+## **What is Payment Abstraction?**
 
 Imagine having a skilled translator sitting between your online application and the numerous payment providers out there. That's payment abstraction! It acts as a middleman, presenting a unified interface to your application. This means your developers don't need to stress about the intricate details of each individual payment gateway. Instead, they can make clear, consistent requests to the abstraction layer, which handles all the complexities of interacting with the right payment provider.
 
