@@ -30,30 +30,30 @@ Payment abstraction offers practical solutions to the challenges mentioned above
 
 ### Fragmented regulatory landscape:<a id="fragmented-regulatory-landscape"></a>
 
-**Centralized compliance management**: A well-designed abstraction layer can help consolidate compliance efforts, managing data handling, security protocols, and reporting in a way that's easier to adapt to regional regulations.
+1. **Centralized compliance management**: A well-designed abstraction layer can help consolidate compliance efforts, managing data handling, security protocols, and reporting in a way that's easier to adapt to regional regulations.
 
-**Adapting to change**: If regulations change in a specific country, modifications can be contained within the abstraction layer, reducing the need for major overhauls across your entire application.
+2. **Adapting to change**: If regulations change in a specific country, modifications can be contained within the abstraction layer, reducing the need for major overhauls across your entire application.
 
 
 ### Lack of Interoperability:<a id="lack-of-interoperability"></a>
 
-**Technical translator**: Payment abstraction acts as a bridge, handling variations in payment flows, data formats, and APIs, providing a consistent way to interact with multiple payment providers.
+1. **Technical translator**: Payment abstraction acts as a bridge, handling variations in payment flows, data formats, and APIs, providing a consistent way to interact with multiple payment providers.
 
-**Adding new payment methods**: When expanding into a new region, the abstraction layer simplifies the process of integrating popular local payment options prevalent in that market.
+2. **Adding new payment methods**: When expanding into a new region, the abstraction layer simplifies the process of integrating popular local payment options prevalent in that market.
 
 
 ### High Transaction Costs:<a id="high-transaction-costs"></a>
 
-**Provider comparison**: While abstraction doesn't eliminate fees, it makes it easier to route transactions to competitive options.
+1. **Provider comparison**: While abstraction doesn't eliminate fees, it makes it easier to route transactions to competitive options.
 
-**Routing Logic**: A smart abstraction layer can use business rules to route certain transactions to the most cost-effective provider based on factors like currency or location.
+2. **Routing Logic**: A smart abstraction layer can use business rules to route certain transactions to the most cost-effective provider based on factors like currency or location.
 
 
 ### Fraud and Security Concerns:<a id="fraud-and-security-concerns"></a>
 
-**Improved security practices**: By centralizing sensitive payment information, an abstraction layer offers an opportunity to implement robust encryption, access control, and fraud detection measures.
+1. **Improved security practices**: By centralizing sensitive payment information, an abstraction layer offers an opportunity to implement robust encryption, access control, and fraud detection measures.
 
-**Standardization**: It can enforce consistent security standards even when working with providers who have differing approaches.
+2. **Standardization**: It can enforce consistent security standards even when working with providers who have differing approaches.
 
 
 ## Why does one need Payment Abstraction?<a id="why-does-one-need-payment-abstraction"></a>
