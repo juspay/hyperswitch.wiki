@@ -57,13 +57,13 @@ Payment abstraction offers practical solutions to the challenges mentioned above
 
 ## Why does one need Payment Abstraction?<a id="why-does-one-need-payment-abstraction"></a>
 
-Use Case #1: Global Marketplace Expansion
+### Use Case #1: Global Marketplace Expansion
 
 **Problem**: A successful marketplace operating primarily in America wants to expand to Southeast Asia, where they need to accept a variety of regional payment methods they have little prior experience with.
 
 **Solution**: By extending their payment abstraction layer, they can seamlessly integrate new payment providers popular in Southeast Asia. This way, their core application logic remains unchanged, significantly speeding up the expansion process.
 
-Use Case #2: Seamless Provider Replacement
+### Use Case #2: Seamless Provider Replacement
 
 **Problem**: A subscription-based business is unhappy with their current payment gateway due to increasing fees and frequent downtime, and they need to switch providers for improved costs and reliability.
 
