@@ -1,4 +1,4 @@
-## **Introduction**\
+## **Introduction**
 
 Give your customers the freedom to pay the way they want. With payment abstraction, you can offer a seamless checkout experience, no matter where your buyers are or how they prefer to pay.
 
