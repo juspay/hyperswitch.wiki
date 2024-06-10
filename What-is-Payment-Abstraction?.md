@@ -67,7 +67,7 @@ Payment abstraction offers practical solutions to the challenges mentioned above
 
 **Problem**: A subscription-based business is unhappy with their current payment gateway due to increasing fees and frequent downtime, and they need to switch providers for improved costs and reliability.
 
-**Solution**: Thanks to payment abstraction, the migration becomes much smoother. They only need to update configurations and credentials within the abstraction layer, without extensive reconfiguring of their subscription management system.
+**Solution**: With Payment abstraction, you can switch to other subscription provider much smoother. You only need to update configurations and credentials within the abstraction layer, without extensive reconfiguring of their subscription management system.
 
 ## **Conclusion**
 
