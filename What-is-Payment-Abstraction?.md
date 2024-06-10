@@ -69,6 +69,6 @@ Payment abstraction offers practical solutions to the challenges mentioned above
 
 **Solution**: Thanks to payment abstraction, the migration becomes much smoother. They only need to update configurations and credentials within the abstraction layer, without extensive reconfiguring of their subscription management system.
 
-**Conclusion**
+## **Conclusion**
 
 As your business continues to expand and you offer more ways for your customers to pay, payment abstraction becomes more than just a luxury – it becomes a must-have. It creates a payment system that can adapt and grow with your ambitions, ensuring your business is ready for whatever the future holds. If you haven't looked into payment abstraction yet, now is the perfect time to do so!
