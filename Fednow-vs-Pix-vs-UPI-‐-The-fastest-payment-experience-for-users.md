@@ -2,45 +2,43 @@ _Ofcourse, all three are instant payment systems, but we are going to benchmark 
 
 Payment experience is the critical factor which influences the adoption of Account to Account payment systems by digital businesses (or merchants) for Consumer-to-Business use cases. And we will be comparing the payment experiences across three Account-to-Account payment systems in the world - Fednow (US), Pix (Brazil) and UPI (India).
 
-![](https://ibb.co/hsRV1Q7)
-
 Now, let’s have a quick look at how a typical bill payment experience will look like - across Fednow, Pix and UPI. And then we deep dive into how and why such experience diversity exists.
+
+![](https://ibb.co/hsRV1Q7)
 
 ## Factors differentiating the payment experience
 
 It always boils down to two important factors defining and differentiating Payment experiences across Account to Account Payment systems. The approach taken by the payment system operator becomes the key enabler for seamless Consumer-to-Business payment experience.
 
-### #1 - On which domain does the User have to authenticate a payment?
+### On which domain does the User have to authenticate a payment?
 
 If the owner of the Bank account is enabled, authenticating the payment helps to fundamentally prevent fraud and protect the account information of the user. Such authentication may happen in the Bank App (Bank domain) or in the Merchant App (Merchant Domain).
 
 While the Fednow service and Pix always expects the user to navigate to the Bank App for authentication, UPI allows licensed players to authenticate payments using an lightweight SDK to deliver an embedded. This applies for merchants who are licensed as a TPAP (Third Party Application Provider) by the operator of UPI.
 
-| **What’s the difference?** |     |     |
-| --- |     |     | --- | --- |
-| **Fednow** | **Pix** | **UPI** |
-| --- | --- | --- |
-| User must be navigated to the Bank App (Bank Domain) for Payment Authentication | User must be navigated to the Bank App (Bank Domain) for Payment Authentication | The **best possible** user experience _(if the merchant is licensed as a Third party application provider - TPAP) allows the user to authenticate the payment from within the Merchant App._<br><br>The most **predominant** user experience in UPI is that the user will have to navigate to the Bank App for authentication |
-| --- | --- | --- |
+| **Payment system** | **Differentiating aspects** |
+| --- | --- |
+| Fednow | User must be navigated to the Bank App (Bank Domain) for Payment Authentication |
+| Pix | User must be navigated to the Bank App (Bank Domain) for Payment Authentication |
+| UPI | The **best possible** user experience _(if the merchant is licensed as a Third party application provider - TPAP) allows the user to authenticate the payment from within the Merchant App._<br><br>The most **predominant** user experience in UPI is that the user will have to navigate to the Bank App for authentication |
 
-## #2 - How User is navigated from the Merchant App to the Bank App?
+### How User is navigated from the Merchant App to the Bank App?
 
 For the most typical experience of Fednow, Pix and UPI - the user has to navigate to the Bank application and authenticate the payment. Now, shifting between apps might be quite a cumbersome process for the user, and directly impact the conversion rates for digital businesses.
 
-| **What’s the difference?** |     |     |
-| --- |     |     | --- | --- |
-| **Fednow** | **Pix** | **Pix and UPI** |
-| --- | --- | --- |
-| **App notification:** Automatically receiving a mobile app notification to open the Bank App | **App Intent:** The Merchant App can automatically trigger the Bank App with payment context _(possible when the Merchant is a licensed PISP -Payment initiation service provider)_<br><br>**App notification:** Automatically receiving a mobile app notification to open the Bank App and complete payment.<br><br>**Switching Apps:** Copy payment code from the Merchant App, manually switch to the Bank App and complete payment using a payment code. | **App Intent:** The Merchant App can automatically trigger the Bank App _(does not require any license/ certification, since this is an open protocol)._<br><br>**App notification:** Automatically receiving a mobile app notification to open the Bank App and complete payment. |
-| --- | --- | --- |
+| **Payment system** | **Differentiating aspects** |
+| --- | --- |
+| Fednow | **App notification:** Automatically receiving a mobile app notification to open the Bank App |
+| Pix | **App Intent:** The Merchant App can automatically trigger the Bank App with payment context _(possible when the Merchant is a licensed PISP -Payment initiation service provider)_<br><br>**App notification:** Automatically receiving a mobile app notification to open the Bank App and complete payment.<br><br>**Switching Apps:** Copy payment code from the Merchant App, manually switch to the Bank App and complete payment using a payment code. |
+| UPI | **App Intent:** The Merchant App can automatically trigger the Bank App _(does not require any license/ certification, since this is an open protocol)._<br><br>**App notification:** Automatically receiving a mobile app notification to open the Bank App and complete payment. |
 
-_UPI is the fastest payment experience compared to Pix and Fednow._
+**_UPI is the fastest payment experience compared to Pix and Fednow_**
 
 ## Why does such a diversity exist in payment experience?
 
 The experience diversity in such payment systems exists due to various factors, such as regulator’s policy decisions and key objectives behind the launch of the payment system.
 
-## India and UPI
+### India and UPI
 
 With the motive of enabling Fintechs to build apps for UPI use cases, the NPCI (the operator of UPI) took a strong stance to align all major Indian banks to agree upon using a Common SDK based payment authentication system. In overall payment authentication was solved through two fundamental constructs:
 
@@ -51,7 +49,7 @@ The experience was owned by the TPAP, however functionality of authentication wa
 
 _“Such a seamless user experience may not have happened, if UPI was dependent on the Bank’s implementing different authentication mechanisms using their own IT systems.”_
 
-## Brazil and Pix
+### Brazil and Pix
 
 Brazil’s Central Bank solves for payment authentication experience by creating a licensing model for Pix Payment Initiation Service Provider (PISP).
 
@@ -82,4 +80,3 @@ Roughly 145 million consumers in Brazil made more than 36 billion Pix transactio
 And Consumer to Business (C2B) payments is the fastest growing use case for Pix. Around 34% of all Pix transactions in September 2023 were consumers paying businesses – either transacting with merchants in-store or online or to pay billers. Comparatively in September 2022, C2B transactions were only 22% of total Pix transactions.
 
 Pix allows the Private Sector to participate in Pix to make the payment experience seamless for Consumer to Business payments. The Payment Initiator Service offered by licensed PISP providers makes it possible for websites and apps that sell physical and digital products, services and softwares, to initiate payments via Pix directly from their checkout pages, with the aim of simplifying the consumer journey and reducing the number of payment steps.
-
