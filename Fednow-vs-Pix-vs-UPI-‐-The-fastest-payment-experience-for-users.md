@@ -55,6 +55,43 @@ Brazil’s Central Bank solves for payment authentication experience by creating
 
 The PISP license enables non-bank entities to offer payment initiation services. So users can make Pix payments directly from Third-party apps and directly trigger the Bank App interface. Players like Ebanx and Belvo are certified PISP providers who provide such a payment experience.
 
+Below is the list of licensed PISPs for BRazil’s Pix
+
+* Banco Bradesco
+* Banco BTG Pactual
+* Banco BV
+* Banco do Brasil
+* Banco do Estado do Rio Grande do Sul
+* Banco Mercantil do Brasil
+* Banco Ribeirão Preto
+* Banco Safra
+* Banco Santander
+* Banco XP
+* Belvo
+* Celcoin
+* Central Ailos
+* Crystal BMC
+* Cumbuca Instituição de Pagamento Ltda.
+* Ebanx IP
+* Efí
+* Genial Investimentos
+* Google Pay
+* Hub Pagamentos
+* Iniciador IP
+* Inter
+* Itaú Unibanco
+* Mercado Pago
+* Nubank
+* Parati
+* PicPay
+* Quanto Network
+* Sicoob
+* SICREDI
+* U4C
+* Unicred
+
+
+
 ## A primer on Fednow, Pix and UPI
 
 ### Fednow
