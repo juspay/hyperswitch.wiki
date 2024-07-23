@@ -4,7 +4,7 @@ Payment experience is the critical factor which influences the adoption of Accou
 
 Now, let’s have a quick look at how a typical bill payment experience will look like - across Fednow, Pix and UPI. And then we deep dive into how and why such experience diversity exists.
 
-![](https://ibb.co/hsRV1Q7)
+<a href="https://ibb.co/hsRV1Q7"><img src="https://i.ibb.co/hsRV1Q7/fednowvsupivspix.png" alt="fednowvsupivspix" border="0"></a>
 
 ## Factors differentiating the payment experience
 
