@@ -2,9 +2,7 @@ _Ofcourse, all three are instant payment systems, but we are going to benchmark 
 
 Payment experience is the critical factor which influences the adoption of Account to Account payment systems by digital businesses (or merchants) for Consumer-to-Business use cases. And we will be comparing the payment experiences across three Account-to-Account payment systems in the world - Fednow (US), Pix (Brazil) and UPI (India).
 
-![Fednow versus UPI versus Pix](https://ibb.co/hsRV1Q7)
-
-![Fednow vs UPI vs Pix](https://ibb.co/hsRV1Q7)
+![](https://ibb.co/hsRV1Q7)
 
 Now, let’s have a quick look at how a typical bill payment experience will look like - across Fednow, Pix and UPI. And then we deep dive into how and why such experience diversity exists.
 
