@@ -2,8 +2,8 @@
 
 ### 1. **Sign Up for Hacktoberfest:**
 
-   - First, make sure you’ve[ signed up for Hacktoberfest](https://hacktoberfest.com/) to be eligible for the event.
-
+   - First, make sure you’ve[ signed up for Hacktoberfest](https://hacktoberfest.com/) to be eligible for the event. 
+   - Check out the Appwrite repository on [GitHub](https://github.com/appwrite). Ensure you “Star” and “Like” the repo so you can find it easily
    - Hyperswitch requires you to submit at least 1 accepted pull request between October 1st and October 31st to qualify for rewards.
 
    - If you submit more than 3 accepted pull requests between October 1st and October 31st to qualify for Premium rewards
