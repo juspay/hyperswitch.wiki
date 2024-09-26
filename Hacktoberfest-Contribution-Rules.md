@@ -6,7 +6,7 @@
    - Check out the Hyperswitch repository on [GitHub](https://github.com/juspay/hyperswitch). Ensure you “Star” and “Like” the repo so you can find the issues easily
    - Hyperswitch requires you to submit at least 1 accepted pull request between October 1st and October 31st to qualify for rewards.
 
-   - If you submit more than 3 accepted pull requests between October 1st and October 31st to qualify for Premium rewards
+   - If you submit more than 3 accepted pull requests between October 1st and October 31st, you'll qualify for Premium rewards.
 
 2. **Explore the Repository:**
 
