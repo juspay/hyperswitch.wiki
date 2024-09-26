@@ -9,7 +9,7 @@ Create an engaging step-by-step video tutorial to guide users and maintainers th
 Here is an example: [Hyperswitch WooCommerce Plugin - Installation & Activation](https://www.youtube.com/watch?v=jkthFr-PwEw)
 
 **2. Written Tutorial**:\
-Prefer to write? No problem! Create a comprehensive written tutorial that explains how to set up Hyperswitch and integrate it with other systems. Include screenshots and code snippets for a hands-on learning experience. Walk new users through the dashboard, API keys, configuration options, and more to ensure they can start processing payments effortlessly. Are you thinking about what next after writing? Just host the content on [**Dev.to**](http://dev.to) ****and share the content links with us.
+Prefer to write? No problem! Create a comprehensive written tutorial that explains how to set up Hyperswitch and integrate it with other systems. Include screenshots and code snippets for a hands-on learning experience. Walk new users through the dashboard, API keys, configuration options, and more to ensure they can start processing payments effortlessly. Are you thinking about what next after writing? Just host the content on [**Dev.to**](http://dev.to) and share the content links with us.
 
 
 ### **What will you Learn?**
