@@ -65,9 +65,9 @@
 
 ## **Rewards**
 
-### - **1 Issue Completed:** Contributors who submit and get 1 PR merged will receive a Hacktoberfest t-shirt from our team.
+### - **1 Issue Completed:** Contributors who submit and get 1 PR merged will receive a Hyperswitch t-shirt from our team.
 
-### - **3+ Issues Completed:** Contributors with more than 3 merged PRs will be rewarded with an exclusive Hacktoberfest hoodie.
+### - **3+ Issues Completed:** Contributors with more than 3 merged PRs will be rewarded with an exclusive Hyperswitch Swag kit.
 
 ## **Other Information - No Code Contribution**
 
