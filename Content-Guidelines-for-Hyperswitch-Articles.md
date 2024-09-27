@@ -62,7 +62,7 @@ In today’s world, it’s hard to restrict AI tool usage, but we expect contrib
 
 # SEO Guidelines
 
-- Please keep the content about payment orchestration in general from a learning perspective, these articles need not to mention hyperswitch or any other payment orchestrator until necessary.
+- Please keep the content about payment orchestration in general from a learning perspective.
 
 - Word limit - \~1500+ words (Feel free to go beyond this limit, if needed).
 
