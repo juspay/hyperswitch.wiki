@@ -81,7 +81,7 @@ For contributors working on **Plugin Development** as part of the bounty program
 - Clearly describe the work done in the PR description, referencing the issue and detailing how you have met the acceptance criteria.
 - After submission, the maintainers will review the PR. They may request changes or enhancements, so ensure your availability to address feedback.
 
-**Note**: If there is any change in the Submission Process, the same will be communicated over the Community Channels, we request the contributors to be active on these channels.
+### **Note**: If there is any change in the Submission Process, the same will be communicated over the Community Channels, we request the contributors to be active on these channels.
 
 ***
 
