@@ -84,7 +84,7 @@ You can sign up for our Sandbox environment and generate your API key.
 
 6. **Where can I ask questions if I face any issues?**
 
-We recommend reaching out to us via our community channels on Slack or Discord.
+We recommend reaching out to us via our community channels on [Slack](https://join.slack.com/t/hyperswitch-io/shared_invite/zt-2jqxmpsbm-WXUENx022HjNEy~Ark7Orw) or [Discord](https://discord.gg/wJZ7DVW8mm).
 
 7. **What happens if the same GitHub user participates in multiple teams?**
 
@@ -102,19 +102,17 @@ Individual or team, we will initiate the price money distribution for the POCs e
 
 No, we would recommend each team/Individual to participate on a single Plugin only.
 
+11. **What should the Approach doc consist?**
+
+Approach doc should outline a high-level plan detailing the plugin’s core features, how it integrates with Hyperswitch’s API, and how it will address the identified problem. Include key functionalities, technical stack, and how you’ll handle edge cases to ensure seamless performance.
 
 ***
-
 
 ### **Note:**
 
 **Participation guidelines may change if the number of participants increases.**
 
 We recommend staying active in our community to stay informed about any timeline changes.
-
-***
-
-**Good luck**
 
 ***
 
