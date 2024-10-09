@@ -98,6 +98,11 @@ We will announce the list of shortlisted candidates in our community.
 
 Individual or team, we will initiate the price money distribution for the POCs email that is shared in the Registration form
 
+10. **Can the same team/individual can build multiple Plugins?**
+
+No, we would recommend each team/Individual to participate on a single Plugin only.
+
+
 ***
 
 
