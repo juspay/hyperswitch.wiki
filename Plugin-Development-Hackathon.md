@@ -23,7 +23,7 @@
 
 - [**MedusaJs <> Hyperswitch Plugin**](https://github.com/juspay/hyperswitch/issues/6007)**:** $2000
 
-- [**CommerceTools <> Hyperswitch Plugin**](https://github.com/juspay/hyperswitch/issues/6007)**:** $2000
+- [**CommerceTools <> Hyperswitch Plugin**](https://github.com/juspay/hyperswitch/issues/6008)**:** $2000
 
 - [**Prestashop <> Hyperswitch Plugin**](https://github.com/juspay/hyperswitch/issues/6000)**:** $2000
 
