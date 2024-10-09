@@ -94,6 +94,10 @@ Any individual found participating in multiple teams will be disqualified.
 
 We will announce the list of shortlisted candidates in our community.
 
+9. **How will the Price money be distributed for a team?**
+
+Individual or team, we will initiate the price money distribution for the POCs email that is shared in the Registration form
+
 ***
 
 
