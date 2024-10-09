@@ -105,4 +105,12 @@ We recommend staying active in our community to stay informed about any timeline
 
 ***
 
-**Good luck, and we look forward to seeing your innovative plugins!**
+**Good luck**
+
+***
+
+### Please make sure to read this through the below Guidelines before attempting the problem statements
+
+[Contribution Guidelines](https://github.com/juspay/hyperswitch/blob/main/docs/CONTRIBUTING.md)
+[Bounty Program Guidelines](https://github.com/juspay/hyperswitch/wiki/Guidelines-for-Bounty-Program)
+[Terms of Contest](https://github.com/juspay/hyperswitch/blob/main/docs/TERMS_OF_CONTEST.md)
