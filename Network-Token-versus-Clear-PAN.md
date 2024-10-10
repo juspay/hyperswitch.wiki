@@ -1,5 +1,3 @@
-# Network Tokens versus Clear PAN
-
 The benefits of Network Tokens are well appreciated and truly valuable to the payment ecosystem. Network Tokens replace sensitive card data with unique, one-time-use tokens, reduces the risk vector of data breaches and simplifies compliance with data protection regulations. Adopting network tokens can directly uplift your auth rates by 4.6%. 
 
 _Beyond Network Tokenization, could there be scenarios for further window of opportunity to further optimize your auth rates with a Clear Primary Account Number (Clear PAN) strategy?_
