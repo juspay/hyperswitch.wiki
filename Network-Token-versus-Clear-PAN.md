@@ -28,7 +28,7 @@ Lack of interoperability: Some PSPs might obfuscate the actual network tokens wi
 ### Implement Detokenize and Retry strategy
 If the transaction request with the Network Token fails, be sure to implement a retry strategy with de-tokenization. Work with a PCI certified partner to securely detokenize the network token into clear PAN and retry the payment. This can salvage auth failures due to the network token failures.
 
-<a href="https://freeimage.host/i/29qVYCP"><img src="https://iili.io/29qVYCP.md.png" alt="29qVYCP.md.png" border="0" width="750"></a>
+<a href="https://freeimage.host/i/29qVYCP"><img src="https://iili.io/29qVYCP.md.png" alt="29qVYCP.md.png" border="0"></a>
 
 ### Rollout network tokenization at a BIN level and establish benefits
 Ensure that you roll out your network tokenization strategy at a BIN level and establish the auth rate uplift before you fully switch to a network token. Network tokenization is also going to have an additional cost to the payment processing costs, and hence it is better to ensure that the auth rate uplift is significant enough to justify the costs incurred.
