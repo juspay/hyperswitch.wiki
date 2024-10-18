@@ -1,5 +1,7 @@
 # Open Source Payments is the Path Forward
 
+> by [Nishant Sameer, VP Product at Juspay](https://www.linkedin.com/in/nishantsameer/)
+
 For enterprises, managing a payments stack is a complex problem. Today’s leading companies have perfected it by developing their own closed source payment kernels. And everyone is developing theirs from scratch, and spending years maintaining their implementations. 
 
 When you look at them closely, all such systems are designed to offer the same core “functional abstractions” and "control plane abstractions".
