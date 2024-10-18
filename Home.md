@@ -25,7 +25,9 @@ Going back to the early days of high performance computing, tech companies inves
 Today Linux is the standard foundation for the Internet - for both cloud computing and operating systems that run most mobile devices and endpoints – and we all benefit from superior products because of it. 
 
 > Why isn’t there a common-core for these functions that make up Payments - a core so advanced, open, and capable like Linux?
+
 > Why do leading tech companies develop them from scratch and spend years maintaining their closed implementations, while each reinventing the same things?
+
 > Why is open source the best development stack for payments innovators?
 
 It has been an exciting journey since [Hyperswitch](https://hyperswitch.io/) was open sourced in October 2022. We came across a lot of Architects, CTOs, Payment product managers. 
