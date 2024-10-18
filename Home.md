@@ -2,7 +2,9 @@
 
 For enterprises, managing a payments stack is a complex problem. Today’s leading companies have perfected it by developing their own closed source payment kernels. And everyone is developing theirs from scratch, and spending years maintaining their implementations. 
 
-When you look at them closely, all such systems are designed to offer the same core “functional abstractions”. 
+When you look at them closely, all such systems are designed to offer the same core “functional abstractions” and "control plane abstractions".
+
+[![22zcqt1.md.png](https://iili.io/22zcqt1.md.png)](https://freeimage.host/i/22zcqt1)
 
 At the heart is the control plane of the kernel that manages 5 core functions: 
 * **Payment workflows:** To control the business logic and lifecycle of the payment
