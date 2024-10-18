@@ -4,7 +4,7 @@ For enterprises, managing a payments stack is a complex problem. Today’s leadi
 
 When you look at them closely, all such systems are designed to offer the same core “functional abstractions” and "control plane abstractions".
 
-<a href="https://ibb.co/6rpdLvy"><img src="https://i.ibb.co/2WLbH8F/image-28.png" alt="image-28" border="0"></a>
+<a href="https://ibb.co/6rpdLvy"><img src="https://i.ibb.co/2WLbH8F/image-28.png" alt="image-28" border="0" width="1000"></a>
 
 At the heart is the control plane of the kernel that manages 5 core functions: 
 * **Payment workflows:** To control the business logic and lifecycle of the payment
