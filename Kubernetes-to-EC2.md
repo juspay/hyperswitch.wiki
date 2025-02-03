@@ -1,4 +1,4 @@
-### **Cost Optimization: Transitioning from Kubernetes to EC2 for Enhanced Kafka Performance**<a id="h.nszcrusc7law"></a>
+### **Transitioning from Kubernetes to EC2 for Enhanced Kafka Performance**<a id="h.nszcrusc7law"></a>
 
 Scaling distributed systems is never just about performance it’s also about cost and operational efficiency. While Kubernetes provided us with a solid foundation for container orchestration, we hit unexpected roadblocks when running Kafka clusters at scale.
 
