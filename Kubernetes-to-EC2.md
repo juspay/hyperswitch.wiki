@@ -38,9 +38,6 @@ This resulted in:
 
 - Operational headaches managing stateful workloads.
 
-**_Impact_**_: Imagine a payment processing system where a 15-second delay occurs every time the system scales. That’s enough to cause failed transactions and lost revenue._
-
-
 #### **3. Kafka Node Management with Strimzi**<a id="h.xq1npi8yc718"></a>
 
 Initially, we relied on Strimzi for managing Kafka clusters. However, it had major drawbacks:
