@@ -1,4 +1,4 @@
-### **Transitioning from Kubernetes to EC2 for Enhanced Kafka Performance**<a id="h.nszcrusc7law"></a>
+### **Transitioning from Kubernetes to EC2 for Enhanced Kafka Performance**
 
 Scaling distributed systems isn’t just about performance, it’s also about cost and operational efficiency. At Hyperswitch, we use Kafka to push events from our app server to underlying data storage, ensuring reliable event streaming and decoupling application logic from direct database writes. While Kubernetes provided a solid foundation for container orchestration, we hit unexpected roadblocks managing Kafka at scale.
 
@@ -13,7 +13,7 @@ After months of firefighting, we decided to move from Kubernetes to EC2, a trans
 
 Here’s the story of that journey, what worked, and the lessons we learned.
 
-### **Why Kubernetes wasn’t working for us**<a id="h.9vt5tfig8mq9"></a>
+### **Why Kubernetes wasn’t working for us**
 
 1\. **Resource Allocation Inefficiencies**
 
@@ -26,7 +26,7 @@ _Imagine paying for a full tank of fuel, but your car only gets 90% of it. Over 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdP2a306t5s-vr00G0rgbQ5sTsSvA5pnTng_bFoF82NJjSIfYurJauYh5LJA47iU0O5FbAP44-KCCYC3hWKpZQw4V8DSVD1q_nv8V_RAso_iBHSo7TyxXHLut7BovaO6Z-cod0u?key=5GiG1BsS--RIpbmgdgRPYBn0)  __![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXeesO-5BxLnmCozjLx8NKo2vgnIGdVZa95zwsecT83wUiGya7LSJrUcPvTsk1JwMIgaG2aJ1BgQyVNIyv_xktRA1uxIKTxY_cwRhwWLZPcquiWOmeU4HZ6yO34c3vZ_RQLBi3o?key=5GiG1BsS--RIpbmgdgRPYBn0)__
 
 
-#### **2. Auto-Scaling Challenges for Stateless Applications**<a id="h.shddj5lsaq83"></a>
+#### **2. Auto-Scaling Challenges for Stateless Applications**
 
 Kubernetes’ auto-scaling mechanism works well for stateless applications, but Kafka isn’t stateless. When resources ran out, Kubernetes would restart our Kafka application instead of efficiently scaling it.
 
@@ -38,7 +38,7 @@ This resulted in:
 
 - Operational headaches managing stateful workloads.
 
-#### **3. Kafka Node Management with Strimzi**<a id="h.xq1npi8yc718"></a>
+#### **3. Kafka Node Management with Strimzi**
 
 Initially, we relied on Strimzi for managing Kafka clusters. However, it had major drawbacks:
 
@@ -51,7 +51,7 @@ Initially, we relied on Strimzi for managing Kafka clusters. However, it had maj
 Managing our Kafka clusters felt like playing whack-a-mole every time we solved one issue, another would pop up.
 
 
-### **Decided to move to EC2**<a id="h.wiiriwfdiwm4"></a>
+### **Decided to move to EC2**
 
 After evaluating various alternatives, we decided to **move Kafka from Kubernetes to EC2**. This gave us more control over **resource allocation, auto-scaling, and cluster management**.
 
@@ -70,7 +70,7 @@ Instead of relying on **third-party tools**, we built an **in-house Kafka Contro
 Result? **Kafka nodes were now automatically recognized and integrated instantly**.
 
 
-#### **2. Precise Resource Allocation**<a id="h.h5mz31gvhqur"></a>
+#### **2. Precise Resource Allocation**
 
 Unlike Kubernetes, where we had limited control over resource provisioning, EC2 allowed us to:
 
@@ -83,7 +83,7 @@ Unlike Kubernetes, where we had limited control over resource provisioning, EC2 
 ![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdtFkzCL5D22ulmqomum51lfGnlw6e19zTPbCT4RRFssQWtDzznZCzaNqvYE5djyo_Ulj8nzLvp76YxqhKGGKVWiaqeUcdNphuMqF9maaEOSOSYrrTGx3dsJgXQ1yex6NVufqAT?key=5GiG1BsS--RIpbmgdgRPYBn0)  ****![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXcltgMQ6PMV92CkJ_Qsw0SQjVuNAjAeNUX0Ss3e6wwwftLYwXgSPCIodAZh8Vmbj2OLw6kkCNWOhmwl2Sz5Uh3Hpnj8uHJo2JUqTsrbI_CLIbXRea0ZRpNqNCRLj8_9BrG2OM1U?key=5GiG1BsS--RIpbmgdgRPYBn0)****
 
 
-#### **3. Streamlined Kafka Node Support**<a id="h.h5elwubcz0kk"></a>
+#### **3. Streamlined Kafka Node Support**
 
 With EC2, we could now:
 
@@ -104,7 +104,7 @@ Last month, we moved from a **T-class instance** to a **C-class instance** in EC
 Instead, on EC2, it was a simple instance upgrade with zero complexity, zero downtime.
 
 
-## **The Impact: Cost Savings & efficiency gains**<a id="h.lvgsgvyok57p"></a>
+## **The Impact: Cost Savings & efficiency gains**
 
 |                        |  Kubernetes  |     EC2    |        Change       |
 | :--------------------: | :----------: | :--------: | :-----------------: |
@@ -112,7 +112,7 @@ Instead, on EC2, it was a simple instance upgrade with zero complexity, zero dow
 | Kafka Node Integration |    Manual    |  Automated | ✅ Zero intervention |
 
 
-## **Key lessons & Takeaways**<a id="h.53tlvtymdlvs"></a>
+## **Key lessons & Takeaways**
 
 1. Not all workloads are ideal for Kubernetes – It’s great for general-purpose container orchestration but not always the best for stateful applications like Kafka.
 
@@ -123,7 +123,7 @@ Instead, on EC2, it was a simple instance upgrade with zero complexity, zero dow
 4. EC2 provides better flexibility – We gained granular control over scaling and performance with EC2.
 
 
-### **Conclusion**<a id="h.ihcj8gzdw4dz"></a>
+### **Conclusion**
 
 If you’re running Kafka on Kubernetes and experiencing similar issues, EC2 might be a better fit.
 
