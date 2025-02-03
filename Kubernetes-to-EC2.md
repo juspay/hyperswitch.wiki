@@ -1,6 +1,6 @@
 ### **Transitioning from Kubernetes to EC2 for Enhanced Kafka Performance**<a id="h.nszcrusc7law"></a>
 
-Scaling distributed systems isn’t just about performance—it’s also about cost and operational efficiency. At Hyperswitch, we use Kafka to push events from our app server to underlying data storage, ensuring reliable event streaming and decoupling application logic from direct database writes. While Kubernetes provided a solid foundation for container orchestration, we hit unexpected roadblocks managing Kafka at scale.
+Scaling distributed systems isn’t just about performance, it’s also about cost and operational efficiency. At Hyperswitch, we use Kafka to push events from our app server to underlying data storage, ensuring reliable event streaming and decoupling application logic from direct database writes. While Kubernetes provided a solid foundation for container orchestration, we hit unexpected roadblocks managing Kafka at scale.
 
 - Costs were rising due to inefficiencies in resource allocation.
 
