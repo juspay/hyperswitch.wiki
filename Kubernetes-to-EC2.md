@@ -111,6 +111,7 @@ Instead, on EC2, it was a simple instance upgrade with zero complexity, zero dow
 |          Cost          |  $180/month  | $130/Month |    🔻 28% Savings   |
 | Kafka Node Integration |    Manual    |  Automated | ✅ Zero intervention |
 
+These metrics are specific to our Hyperswitch stack
 
 ## **Key lessons & Takeaways**
 
