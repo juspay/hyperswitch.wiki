@@ -1,139 +1,85 @@
-Testing a payments product is rarely straightforward. Payments are not just API calls and responses—they involve complex user journeys, redirections to external systems, multi-step authentication, and a variety of payment methods. As our product scaled, so did the complexity of testing these flows reliably and efficiently.
+Testing a payments product is far from straightforward. Payments are not just API calls and responses; they involve complex user journeys, external redirections, multi-step authentication, and multiple payment methods. As our product scaled, testing these flows reliably became more difficult, and our existing tools couldn't keep up.
 
-We started with Postman for API testing, which helped validate basic scenarios early on. But as we introduced more interactivity in the front end and added support for multiple payment connectors, Postman quickly reached its limits. We needed a framework that could test the full user experience, handle authentication flows, and scale with our growing system.
+We started with Postman for API testing, which helped validate basic scenarios in the early stages. But as we introduced more front-end interactivity and supported multiple payment connectors, Postman hit its limits. We needed a framework that could test the full user experience, handle authentication flows, and scale with our growing product.
 
-After evaluating several options—including Selenium—we chose Cypress as our front-end and end-to-end testing framework. This post outlines the specific challenges we faced, why Postman and Selenium could not fully address them, and how Cypress helped us build a robust, maintainable, and scalable testing strategy.
+We evaluated several alternatives, including Selenium, and eventually chose Cypress as our front-end and end-to-end testing framework. This post outlines the challenges we faced, why Postman and Selenium didn’t work for us, and how Cypress helped us build a more scalable and reliable testing strategy.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdm0lpVse13Bxv4GXxlDt_ftV6_3soX465AxCRxtxw3iHtT9RVlr8qzRDv1TlARnQqABMCHzhWWrSpyeGBIelIkJCfo9t4i-o-6VzdOGzrpRF-Kffo7czZaMYqwjrdZ8RgxwuI?key=NSoj3supDQe1tLNXl0TZ_1SY)
+## **Challenges in Testing a Payments Platform**<a id="h.up5cs6i7m3dq"></a>
 
+Testing payments is different from typical web applications. Real-world complexity introduces several unique challenges:
 
-### **The Challenges of Testing a Payments System** <a id="h.7815kshdnfpo"></a>
+### **1. Redirection-Based Authentication Flows**<a id="h.kl7pg9lwlzzt"></a>
 
-Testing payments is not like testing a typical CRUD application. There are a number of real-world complexities that any testing tool needs to handle. Here are some of the major ones we faced:
+Many payment flows require 3D Secure (3DS), OTP verification, or redirects to banking pages. Postman, being limited to backend API testing, could not simulate these flows. Selenium could manage redirects, but required extra work to preserve session state. Cypress allowed us to run tests inside a real browser session with state continuity, making these flows easier to test end to end.
 
+### **2. Multiple Payment Connectors**<a id="h.wla5rk9bcwjr"></a>
 
-#### 1. Redirection-Based Authentication Flows<a id="h.xduz7vh1o8lv"></a>
+We support multiple payment service providers (PSPs), each with different APIs and authentication mechanisms. This resulted in duplicated test flows, inconsistent coverage, and slower regression cycles. We needed a single framework flexible enough to support these variations without bloating the test suite.
 
-Many payment flows involve 3D Secure authentication, OTP validation, or redirects to external banking pages. Postman, being an API-only tool, had no way to simulate or verify these user interactions. Even browser automation tools like Selenium required extra work to manage session continuity across redirects.
+### **3. Cross-Platform and Cross-Browser Testing**<a id="h.jkrqev3422az"></a>
 
-Cypress gave us a way to handle these flows more naturally, simulating a real user navigating through redirections and returning to the application with the session intact.
+Transactions happen on desktop, mobile web, and within in-app browsers. Ensuring consistency across Chrome and Firefox was critical. Postman offered no support here, and Selenium's browser automation came with setup overhead. Cypress made this simpler with more predictable outcomes.
 
+### **4. Managing Credentials and State**<a id="h.wzynfpu8rzkk"></a>
 
-#### 2. Supporting Multiple Payment Connectors<a id="h.ffdmzbw4xx20"></a>
+As test coverage expanded, managing sensitive credentials, sessions, and setup steps became a challenge. Postman's environment scripting was difficult to scale, especially across teams.
 
-Our product supports several payment service providers (PSPs), each with its own authentication rules, APIs, and user experiences. This created a few key problems:
+## **Why Postman Was Not Enough**<a id="h.qnl3ms7zbf9z"></a>
 
-- We had to maintain separate test cases for each provider
+Postman helped us validate backend functionality in the early stages. But its limitations became apparent as our product matured.
 
-- Ensuring consistency across flows became difficult
+### **No Real User Flow Simulation**<a id="h.vv9ciktn6tj0"></a>
 
-- Test coverage was fragmented, and regression testing took longer
+Postman couldn't replicate actual user interactions or test transitions between pages. It could confirm an API returned a success response, but not whether the UI reflected that state.
 
-We needed a unified framework that could abstract these differences and allow us to scale our tests with minimal duplication.
+### **Stateless by Default**<a id="h.xcfukzg5y1es"></a>
 
+Each request in Postman is isolated. Managing workflows like login followed by payment and authentication was complex and fragile.
 
-#### 3. Cross-Platform, Cross-Browser Testing<a id="h.y7royqdrq7fe"></a>
+### **No Front-End Validation**<a id="h.xxs4df67184f"></a>
 
-Payments happen across platforms—desktop, mobile web, and embedded browsers inside mobile apps. Ensuring a consistent experience across browsers like Chrome and Firefox was essential, but not something Postman could cover. We needed a tool that could run browser-based tests in a reliable and repeatable way.
+Postman could not check what the user sees. We had no way to confirm whether the UI showed a success message or if redirection occurred as expected.
 
+### **Difficult to Scale**<a id="h.dhuui2cc7kko"></a>
 
-#### 4. Managing Credentials and Test State<a id="h.yscoil23t2ph"></a>
+As our tests grew, Postman collections became harder to maintain. Credentials, test data, and setup logic had to be managed manually.
 
-As our test suite grew, so did the complexity of managing sensitive data and consistent state across tests. With Postman, adding new test cases meant managing tokens, test cards, and setup steps manually. This approach quickly became hard to maintain and slowed us down when expanding coverage.
+## **Why We Did Not Choose Selenium**<a id="h.jp7sh0c7lc3h"></a>
 
+Selenium is a robust automation tool, but it didn’t align with our priorities.
 
-### **Why Postman was not Enough**<a id="h.h1dk06encuwb"></a>
+### **Tooling and Language Mismatch**<a id="h.jjnxu18r400r"></a>
 
-Postman served us well in the early stages of our product. It allowed us to test individual APIs, validate responses, and debug issues quickly. But as our system evolved into a more stateful, interactive platform, Postman’s limitations became clear.
+Selenium tests are typically written in Java or Python. Our front-end team uses JavaScript and TypeScript, so using Selenium would introduce unnecessary complexity.
 
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfZwabucbRZOrMCDzpmpJaecTF5Aq6CV9TTxrLZbCpuXMDTp44JFvYoVRn15TJMrI28djmg05UF--Ub3ZgxaVNhPxCv_yQXojSlXYQBqcUWQOAdFlL7TmoGxUOVH39b_Y1RKrHH?key=NSoj3supDQe1tLNXl0TZ_1SY)
+### **Performance and Debugging**<a id="h.64sdscedp01y"></a>
 
+Selenium runs tests using WebDriver, which increases latency. Debugging test failures often involved reading logs instead of inspecting steps visually. Cypress made this faster with its built-in UI.
 
-#### Inability to Simulate Real User Flows<a id="h.4rqukj8aqqbx"></a>
+### **Setup Complexity**<a id="h.j336vlopyoxa"></a>
 
-Payments are not just about what happens on the backend. They involve front-end interactions, redirections to third-party pages, and dynamic user decisions. Postman could test whether an API returned a 200 status—but it could not validate that the user was redirected correctly, authenticated successfully, or saw the right UI feedback after completing a payment.
+Selenium required managing drivers and integrating with CI manually. We were looking for a more developer-friendly approach with minimal configuration.
 
+## **Why Cypress Worked**<a id="h.k7nz7dwpm1x5"></a>
 
-#### Lack of Session and State Awareness<a id="h.pfsuzgjb2lrw"></a>
+Cypress gave us a practical and scalable solution.
 
-Postman executes requests in isolation. While you can chain requests using scripts and environments, it does not natively support full session management. Testing workflows like login followed by payment initiation and 3DS redirection became increasingly error-prone as we tried to preserve state manually between requests.
+### **JavaScript Native and Easy to Adopt**<a id="h.aypgtik5mhmu"></a>
 
+Cypress fits into our existing stack, and our developers were productive from day one. Its syntax is intuitive and readable.
 
-#### No Front-End Visibility<a id="h.2t7vx6ywfj6o"></a>
+### **Full Stack Test Coverage**<a id="h.yqwy9j32lc3y"></a>
 
-Postman cannot validate what is rendered on the UI. Even when an API call succeeds, we had no insight into how the front-end responded. Was the "Payment Successful" message shown? Did the page transition as expected? Postman simply could not answer those questions.
+We could simulate user actions, intercept API calls, and validate UI updates within the same test. This gave us better coverage and faster feedback.
 
+### **Visual Debugging**<a id="h.ilp9a1jhnv8t"></a>
 
-#### Scaling Test Coverage was Hard<a id="h.ipj1ujm7m6hz"></a>
+Cypress provides snapshots of each test step, making it easier to pinpoint issues without reading logs.
 
-As we added more connectors and edge cases, maintaining Postman collections became unwieldy. We had to:
+### **CI Integration**<a id="h.zggomeme7ggz"></a>
 
-- Duplicate flows across environments
+Cypress integrates smoothly with GitHub Actions. Every pull request now runs tests automatically, helping us catch regressions before they reach production.
 
-- Rely on test data that had to be manually updated
+## **Closing Reflections**<a id="h.t2jqhoc3akew"></a>
 
-- Write increasingly complex scripts to simulate flows
-
-It became clear that what started as a useful tool for API testing was not built to handle real-world payment scenarios at scale.
-
-
-### **Why we did not choose Selenium**<a id="h.6une0mq18zjc"></a>
-
-We considered Selenium for browser automation during our evaluation phase. It is widely used and battle-tested, but it did not align well with our goals. Here’s why:
-
-
-#### Limited Developer Ergonomics<a id="h.g8o6mlliuuyg"></a>
-
-Selenium tests are usually written in Java or Python. Our front-end team works primarily in JavaScript and TypeScript, so adopting Selenium would have created a disconnect in tooling and made test contributions harder.
-
-
-#### Slower Execution and Debugging<a id="h.dc4ykc52ehfj"></a>
-
-Selenium uses a WebDriver to control the browser, which introduces latency and makes test runs slower. It also lacks the real-time visibility we wanted. Debugging issues in Selenium often involves digging through logs, while Cypress provides a visual, time-traveling debugger that lets you replay every test step.
-
-
-#### Setup and Infrastructure Overhead<a id="h.782ygy4yvwwj"></a>
-
-Setting up Selenium involves managing WebDriver binaries, test runners, and integrating with CI pipelines manually. We wanted a solution that was easier to set up, required fewer moving parts, and worked well out of the box.
-
-
-### **Why Cypress worked for us**<a id="h.dpfxfrfvbl8z"></a>
-
-After moving beyond Postman and evaluating tools like Selenium, Cypress emerged as the clear winner for our current use cases. Here is what made it a strong fit:
-
-
-#### **Seamless JavaScript Integration**<a id="h.kb8vsgnyoxm6"></a>
-
-Cypress tests are written in JavaScript, which made it easy for our front-end engineers to contribute. The syntax is clean, readable, and fits naturally into our existing codebase.
-
-
-#### **Unified API and UI Testing**<a id="h.idmsi07qfyh"></a>
-
-Cypress allowed us to test both API responses and UI interactions within a single test flow. We could:
-
-- Intercept API calls and stub responses
-
-- Validate that UI updates reflected the expected state
-
-- Test real end-to-end payment flows from start to finish
-
-This gave us full confidence in the system without needing to mock external behaviors.
-
-
-#### **Built-In Debugging and Time Travel**<a id="h.z34xwbxvkco2"></a>
-
-Cypress’s built-in UI lets us inspect every test run in detail. Failed tests can be replayed step by step, making it easy to identify where things went wrong. This drastically reduced the time we spent debugging compared to log-based tools.
-
-
-#### **Easy CI/CD Integration**<a id="h.xutvgu1m225o"></a>
-
-Cypress integrates smoothly with GitHub Actions and other CI tools. We were able to plug it into our workflow and run tests on every pull request, catching regressions before they reached production. The fast feedback loop helped us maintain quality without slowing down development.
-
-
-### **Final Thoughts**<a id="h.79bruhabvg2e"></a>
-
-Testing payments is a different ballgame. It involves external redirections, dynamic user journeys, and sensitive state handling that traditional API tools like Postman cannot fully capture. While we considered Selenium during our evaluation, it did not align with our goals for speed, simplicity, and developer ownership.
-
-Cypress provided the right mix of power and usability. It helped us bridge the gap between API and UI testing, fit perfectly with our front-end tech stack, and offered visibility into how users actually interact with our product.
-
-For teams building complex workflows on modern web applications, Cypress offers a reliable and developer-friendly path to scalable testing.
+Testing payment systems is uniquely complex. Authentication, third-party redirects, and dynamic UI flows are hard to capture with traditional tools. Postman was helpful early on but didn’t scale. Selenium was powerful but required too much setup and didn't fit our workflow\.Cypress helped us bring API and UI testing together. It improved reliability, simplified debugging, and enabled developers to take ownership of testing. For any team building interactive, stateful applications—especially in payments—Cypress is a strong choice.
