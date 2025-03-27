@@ -4,6 +4,8 @@ We started with Postman for API testing, which helped validate basic scenarios i
 
 We evaluated several alternatives, including Selenium, and eventually chose Cypress as our front-end and end-to-end testing framework. This post outlines the challenges we faced, why Postman and Selenium didn’t work for us, and how Cypress helped us build a more scalable and reliable testing strategy.
 
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXdm0lpVse13Bxv4GXxlDt_ftV6_3soX465AxCRxtxw3iHtT9RVlr8qzRDv1TlARnQqABMCHzhWWrSpyeGBIelIkJCfo9t4i-o-6VzdOGzrpRF-Kffo7czZaMYqwjrdZ8RgxwuI?key=NSoj3supDQe1tLNXl0TZ_1SY)
+
 ## **Challenges in Testing a Payments Platform**<a id="h.up5cs6i7m3dq"></a>
 
 Testing payments is different from typical web applications. Real-world complexity introduces several unique challenges:
@@ -27,6 +29,8 @@ As test coverage expanded, managing sensitive credentials, sessions, and setup s
 ## **Why Postman Was Not Enough**<a id="h.qnl3ms7zbf9z"></a>
 
 Postman helped us validate backend functionality in the early stages. But its limitations became apparent as our product matured.
+
+![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXfZwabucbRZOrMCDzpmpJaecTF5Aq6CV9TTxrLZbCpuXMDTp44JFvYoVRn15TJMrI28djmg05UF--Ub3ZgxaVNhPxCv_yQXojSlXYQBqcUWQOAdFlL7TmoGxUOVH39b_Y1RKrHH?key=NSoj3supDQe1tLNXl0TZ_1SY)
 
 ### **No Real User Flow Simulation**<a id="h.vv9ciktn6tj0"></a>
 
