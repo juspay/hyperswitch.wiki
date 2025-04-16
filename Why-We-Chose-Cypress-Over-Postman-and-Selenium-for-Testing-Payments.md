@@ -1,3 +1,5 @@
+> by Sundari
+
 Testing a payments product is rarely straightforward. Payments are not just API calls and responses—they involve complex user journeys, redirections to external systems, multi-step authentication, and a variety of payment methods. As our product scaled, so did the complexity of testing these flows reliably and efficiently.
 
 We started with Postman for API testing, which helped validate basic scenarios early on. But as we introduced more interactivity in the front end and added support for multiple payment connectors, Postman quickly reached its limits. We needed a framework that could test the full user experience, handle authentication flows, and scale with our growing system.
