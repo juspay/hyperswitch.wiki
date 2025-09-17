@@ -52,5 +52,5 @@ Prefer to write? No problem! Create a comprehensive written tutorial that explai
 
 Check out our **Documentation** for all the resources you'll need to create a top-notch video or written tutorial. Share your tutorials with the community, and let’s continue building the future of payments together!
 
-Join our Community: [Discord](https://discord.com/invite/wJZ7DVW8mm) | [Slack](https://join.slack.com/t/hyperswitch-io/shared_invite/zt-2jqxmpsbm-WXUENx022HjNEy~Ark7Orw)\
+Join our Community: [Slack](https://join.slack.com/t/hyperswitch-io/shared_invite/zt-2jqxmpsbm-WXUENx022HjNEy~Ark7Orw)\
 Don’t forget to [Star Us on GitHub](https://github.com/juspay/hyperswitch) to receive updates on new issues
