@@ -3,7 +3,7 @@
 ### 1. **Sign Up for Hacktoberfest:**
 
    - First, make sure you’ve[ signed up for Hacktoberfest](https://hacktoberfest.com/) to be eligible for the event. 
-   - Check out the Hyperswitch repository on [GitHub](https://github.com/juspay/hyperswitch). Ensure you “Star” and “Like” the repo so you can find the issues easily.
+   - Check out the Hyperswitch repository on [GitHub](https://github.com/juspay/hyperswitch). Ensure you “Star” the repo so you can find the issues easily.
    - Hyperswitch requires you to submit at least 1 accepted pull request between October 1st and October 31st to qualify for rewards.
 
    - If you submit more than 3 accepted pull requests between October 1st and October 31st, you'll qualify for Premium rewards.
@@ -57,7 +57,7 @@
 
 6. **Technical Support & Issue Guidelines:**
 
-   - **Need Help?** Just ping us on **[Discord](https://discord.gg/wJZ7DVW8mm)** or **[Slack](https://join.slack.com/t/hyperswitch-io/shared_invite/zt-2jqxmpsbm-WXUENx022HjNEy~Ark7Orw)** with the issue link and your doubt. We’re here for you!
+   - **Need Help?** Just ping us on **[Slack](https://join.slack.com/t/hyperswitch-io/shared_invite/zt-362xmn7hg-ujdw8Wvx_~BgNTLrCcdCPw)** with the issue link and your doubt. We’re here for you!
 
    - **Give Us a Heads-Up:** Can’t continue? Let us know so we can reassign it smoothly.
 
