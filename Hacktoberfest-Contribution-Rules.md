@@ -67,7 +67,7 @@
 
 ### - **1 Issue Completed:** Contributors who submit and get 1 PR merged will receive a Hyperswitch t-shirt from our team.
 
-### - **3+ Issues Completed:** Contributors with more than 3 merged PRs will be rewarded with an exclusive Hyperswitch Swag kit.
+### - **3+ Issues Completed:** Contributors with more than 3 merged PRs will be rewarded with a Hyperswitch t-shirt and hoodie kit.
 
 ## **Other Information - No Code Contribution**
 
