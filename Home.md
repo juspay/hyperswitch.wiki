@@ -64,4 +64,4 @@ Starting 2025, we expect future Hyperswitch tool chain to become even more advan
 
 Email: [support.global@juspay.io](mailto:support.global@juspay.io)
 
-[Discord](https://discord.gg/XbHNKqeAjE) | [Slack](https://join.slack.com/t/hyperswitch-io/shared_invite/zt-1k6cz4lee-SAJzhz6bjmpp4jZCDOtOIg) | [LinkedIn](https://www.linkedin.com/company/hyperswitch) | [Twitter](https://twitter.com/HyperSwitchIO)
+[Slack](https://join.slack.com/t/hyperswitch-io/shared_invite/zt-1k6cz4lee-SAJzhz6bjmpp4jZCDOtOIg) | [LinkedIn](https://www.linkedin.com/company/hyperswitch) | [Twitter](https://twitter.com/HyperSwitchIO)
