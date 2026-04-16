@@ -57,3 +57,11 @@ Earlier this year [Hyperswitch](https://hyperswitch.io/) was adopted by an emerg
 Starting 2025, we expect future Hyperswitch tool chain to become even more advanced and get widely used by major enterprises across the world.
 
 **A trustable, open source, hyper-connected payments kernel will be the new path forward in the payments world !!**
+
+---
+
+## Get in Touch
+
+Email: [support.global@juspay.io](mailto:support.global@juspay.io)
+
+[Discord](https://discord.gg/XbHNKqeAjE) | [Slack](https://join.slack.com/t/hyperswitch-io/shared_invite/zt-1k6cz4lee-SAJzhz6bjmpp4jZCDOtOIg) | [LinkedIn](https://www.linkedin.com/company/hyperswitch) | [Twitter](https://twitter.com/HyperSwitchIO)
