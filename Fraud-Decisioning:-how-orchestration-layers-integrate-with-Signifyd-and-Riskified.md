@@ -1,5 +1,4 @@
 
-<img width="1376" height="768" alt="f469e6f35be028b0ee6b622334cac601b43d2003-1376x768" src="https://github.com/user-attachments/assets/995aa247-7b37-451b-8c07-d051fecdde9e" />
 
 In a payment orchestration stack, the fraud decisioning engine sits at one of two points: pre-authorization as an advisory check that runs before the PSP call, or post-authorization as a decisioning layer that runs after the PSP returns an auth response and can hold the payment for manual review. Where it sits determines what data the fraud provider can see, which payment methods are eligible, and what the orchestrator is allowed to do with the response. Hyperswitch ships native Fraud and Risk Management (FRM) connectors for Signifyd and Riskified, configured at the per-gateway, per-payment-method level, with flow: "pre" or flow: "post" selected independently for each combination.
 
