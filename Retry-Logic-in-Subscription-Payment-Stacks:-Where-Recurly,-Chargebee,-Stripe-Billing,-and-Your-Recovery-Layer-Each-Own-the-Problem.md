@@ -1,14 +1,15 @@
 In subscription payment stacks, involuntary churn from failed recurring payments accounts for 20-40% of total customer churn and costs subscription businesses approximately 9% of annual revenue on average. Intelligent retry systems that evaluate 20+ transaction parameters recover approximately a significant portion of those failures.
 
-TL;DR
-Involuntary churn = 20–40% of subscription churn, costing businesses ~9% of annual revenue
-Recovery underperformance is a classification problem. Failures fall into three recoverable categories - hard declines (e.g. false positives from issuer fraud filters), soft declines (e.g. issuer/PSP/network mismatches), and insufficient funds (e.g. user spending, payroll behavior). Each needs a different retry strategy.
-Juspay Hyperswitch Revenue Recovery sits between the subscription platforms like Recurly, Chargebee, Stripe Billing and the PSP. It has 3 main aspects
-Predictor: An ML-based system that scores success probability over the billing cycle.
-Decider: An RL-based system that optimizes the retry schedule against retry budget.
-Core payment features: account updater, partial authorization recovery, multi-card retries, multiple PSP retries and payment method-based Invoice queuing.
-Setup is three dashboard steps, no code changes to the merchant's billing platform or PSP integration.
-Why involuntary churn is harder to recover than it looks
+* TL;DR
+* Involuntary churn = 20–40% of subscription churn, costing businesses ~9% of annual revenue
+* Recovery underperformance is a classification problem. Failures fall into three recoverable categories - hard declines (e.g. false positives from issuer fraud filters), soft declines (e.g. issuer/PSP/network mismatches), and insufficient funds (e.g. user spending, payroll behavior). Each needs a different retry strategy.
+* Juspay Hyperswitch Revenue Recovery sits between the subscription platforms like Recurly, Chargebee, Stripe Billing and the PSP. It has 3 main aspects
+* Predictor: An ML-based system that scores success probability over the billing cycle.
+* Decider: An RL-based system that optimizes the retry schedule against retry budget.
+* Core payment features: account updater, partial authorization recovery, multi-card retries, multiple PSP retries and payment method-based Invoice queuing.
+* Setup is three dashboard steps, no code changes to the merchant's billing platform or PSP integration.
+
+# Why involuntary churn is harder to recover than it looks
 Involuntary churn: Customer loss caused by payment failures rather than deliberate cancellation. Industry research places passive churn from failed payments at 20–40% of total subscription churn, with only 5% of subscribers who churn this way ever resubscribing.
 
 Some failures are not recoverable at all like closed accounts, deliberately cancelled cards, accounts with no Account Updater coverage. These are out of scope for any retry layer; they exit the recovery pipeline immediately and are excluded from retry budget consumption.
@@ -21,7 +22,7 @@ The challenge is the error signal beneath the failure. Card networks issue more 
 
 The hard-decline category in particular is more recoverable than most merchants realize. A standard retry setup classifies fraud-flagged declines as non-retriable and never attempts recovery. An intelligent retry layer learns from historical data which fraud-flagged declines on similar issuer patterns turned out to be false positives, scores each new decline against that pattern, and triggers retries only on the high-probability false positives, leaving genuine hard declines untouched.
 
-How Revenue Recovery is built: Predictor + Decider
+# How Revenue Recovery is built: Predictor + Decider
 Revenue Recovery: Juspay Hyperswitch's revenue recovery module for failed recurring payments. It listens to webhooks from both your payment processors like Stripe, Adyen, Worldpay and others and the subscription billing platforms like Recurly, Chargebee, and Stripe Billing. The revenue recovery module then classifies failures, predicts retry success probability, optimizes the retry schedule against the merchant's retry budget, executes retries across any connected PSP, and writes successful outcomes back to the billing platform before the dunning cycle advances.
 
 Revenue Recovery sits between the merchant's subscription management layer and their payment connector layer. The architecture is configuration-agnostic on either side. It works with SaaS billing platforms (Recurly, Chargebee, Stripe Billing), open-source billing systems, or custom in-house billing implementations, and connects to any combination of PSPs, payment orchestrators, or custom payment solutions.
@@ -49,7 +50,7 @@ The exploration loop is the difference between a single-model retry and a budget
 
 When Revenue Recovery is successful with the transaction or the retry budget is exhausted without recovery, the payment hands-off to the billing layer. Recurly, Chargebee, or Stripe Billing. The two systems are sequential - Revenue Recovery owns the first recovery window, billing owns the success tracking, escalation and stop service aspects.
 
-Which payment features amplify recovery
+# Which payment features amplify recovery
 The Predictor and Decider determine when and whether to retry. The execution itself draws on a set of payment features that increase the surface area for recovery, turning failures that a single-shot retry would miss into recoveries.
 
 Hard Decline Retries. Automatically retries invoices that fail with hard decline codes, within the merchant's configured retry budget. The system identifies false positives by matching each decline against historical data on similar issuer patterns - same issuer, BIN range, and transaction characteristics that produced false positives in the past. The high-probability false positives are retried; genuine hard declines exit the recovery pipeline without consuming retry budget.
@@ -64,7 +65,7 @@ Payment Method-Based Invoice Queuing. Groups all pending invoices by payment met
 
 These features are not separate from the Predictor/Decider logic, they are the levers the Decider can pull. A retry schedule that includes "try alternate saved card on day-3" is only possible if Multi-Card Retries is enabled.
 
-Configuring Revenue Recovery alongside existing subscription engine
+# Configuring Revenue Recovery alongside existing subscription engine
 Revenue Recovery is configured through the Hyperswitch dashboard — no code changes required on the merchant's billing platform or PSP integration. Setup completes in three steps:
 
 Payment processor credentials and webhooks. Connect PSP credentials in the Hyperswitch dashboard and configure Hyperswitch's webhook endpoint with each payment processor. Revenue Recovery begins receiving real-time decline events from the PSP side.
