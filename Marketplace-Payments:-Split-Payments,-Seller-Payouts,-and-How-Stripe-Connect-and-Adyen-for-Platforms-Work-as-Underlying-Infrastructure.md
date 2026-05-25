@@ -14,8 +14,7 @@ Stripe Connect: Stripe's infrastructure for platforms and marketplaces, which al
 
 Direct charge: The payment is created on the connected account, the seller's Stripe account and not on the platform's account. The customer's bank statement shows the seller's business name. Stripe fees are debited from the connected account. The platform's share of the transaction is taken as an application_fee, which Stripe automatically transfers to the platform account.
 
-JSON
-{
+```{
   "split_payments": {
     "stripe_split_payment": {
       "charge_type": "direct",
@@ -24,6 +23,8 @@ JSON
     }
   }
 }
+```
+
 Destination charge: The payment is created on the platform's Stripe account. The customer's bank statement shows the platform's business name. Stripe fees are debited from the platform. The seller's share is transferred to the destination account transfer_account_id after the platform's cut is retained.
 
 The key difference between the two models:
@@ -34,7 +35,7 @@ Hyperswitch passes the charge_type, application_fees,transfer_account_id to Stri
 # How does Adyen for Platforms handle split payments?
 Adyen split settlement: Adyen's infrastructure for platforms uses a `split_items` array in the payment authorization request. Each item in the array specifies a split type, an amount, and optionally an account. The sum of all `amount` fields in the array must equal the total payment amount - Adyen validates this at the API level.
 
-JSON
+```
 {
   "split_payments": {
     "adyen_split_payment": {
@@ -58,6 +59,7 @@ JSON
     }
   }
 }
+```
 The split_type field controls what each item represents:
 
 <img width="669" height="404" alt="Screenshot 2026-05-25 at 11 54 32 AM" src="https://github.com/user-attachments/assets/b0d3140a-f436-438f-aa5d-7d55e6fd22b4" />
@@ -72,7 +74,8 @@ This connector-specific structure exists because Stripe Connect and Adyen for Pl
 
 The full payment create request for a Stripe-routed marketplace payment:
 
-JSON
+
+```
 {
   "amount": 10000,
   "currency": "USD",
@@ -86,6 +89,7 @@ JSON
     }
   }
 }
+```
 
 # How does refund handling work in split payment transactions?
 Refund behavior in split payments differs between Stripe charge types and requires explicit configuration.
@@ -94,7 +98,8 @@ Stripe direct charge refunds: The refund is issued from the connected account's 
 
 Stripe destination charge refunds: Requires both revert_platform_fee: true and revert_transfer: true. The revert_transfer flag returns the transferred funds from the destination (seller) account back to the platform before the refund fires. Without this, the platform account may not have sufficient funds to cover the refund because the seller's portion has already settled to the destination account.
 
-JSON
+
+```
 {
   "refund_id": "ref_001",
   "payment_id": "pay_001",
@@ -106,6 +111,7 @@ JSON
     }
   }
 }
+```
 Adyen split refunds: The same split_items structure used in the original payment is passed in the refund request. Adyen supports proportional refunds - if you refund 50% of the original amount, each split item should reflect the proportional reduction. Adyen validates that the refund split amounts sum to the total refund amount.
 
 # How do recurring split payments work?
